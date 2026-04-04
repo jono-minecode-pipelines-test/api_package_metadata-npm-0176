@@ -1,0 +1,58 @@
+{
+    "name": "1u2mcalculator",
+    "version": "1.0.3",
+    "description": "A simple calculator with TypeScript, Node.js and Inquirer",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "1u2mcalculator": "index.js"
+    },
+    "publishConfig": {
+        "access": "public"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "Umer Mustafa"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "inquirer": "^9.2.16"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "1u2mcalculator@1.0.3",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-FjfsaVcIUgXGzXUgWBSnfvZF2nT9qqEWCuQr/FGvfqVoQ3hNtjlE5aQxDw3JMlrjDXJAxU7Qt/pg51smS36WrQ==",
+        "shasum": "07612d5be13aea49e9b9df42567129861dcd9d59",
+        "tarball": "https://registry.npmjs.org/1u2mcalculator/-/1u2mcalculator-1.0.3.tgz",
+        "fileCount": 4,
+        "unpackedSize": 14728,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQD/52VHsPIhPHsO+gWLyGYURg8rNn2AHragp6cFtgNxEAIgOddtpJOlkHEuoTN5op0HdOan/vR6j2wk7qcMBxQQzBQ="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "umer_mustafa13",
+        "email": "umermustafa2010@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "umer_mustafa13",
+            "email": "umermustafa2010@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1u2mcalculator_1.0.3_1714052746653_0.42708934131072107"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,45 @@
+{
+    "name": "1804d2l",
+    "version": "1.0.1",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "1804d2l@1.0.1",
+    "_nodeVersion": "12.10.0",
+    "_npmVersion": "6.10.3",
+    "dist": {
+        "integrity": "sha512-oDCmOMN0TvOsIfwgnISEFOs/VfFFGDYWB9vrTvGSRj4hHluVbvTfScpO4gLbLacQWtZLVaS4HdKgOhgOV2PD5w==",
+        "shasum": "b24d8ebdd65fc0cea97375f622f73ef4d229210b",
+        "tarball": "https://registry.npmjs.org/1804d2l/-/1804d2l-1.0.1.tgz",
+        "fileCount": 2,
+        "unpackedSize": 420,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJfhkv/CRA9TVsSAnZWagAAatsP/3ic426aCxGeQ6NqxeBH\nrCh8WhFJyt+Si/CV8hnEJxJ+kM7rgQ4WFclboJR6cEHXatQnL68VJOy0Ky+p\nvOnguvjFNPp+Fvz0E+hMMxuMqmgk37aYYoGlPHSiftrkO4w86MVsXxi/zWCm\n7o8VinarLl2QvwgPA1EEmfSecUeyEoeSR9gqCOAQVoqWlAMqgPaO5FQjIsGM\ndqQ1en5G2D5bGE2LBoHlLtdqE+u6F7aNCrAuhyOEssQx6iiVk0Ns9vJBQ4B3\nrxt3W3mrq10/7lmXHarFf+3W7REISbnYPnaCnWi0IrWm3mhu93Zn/oX4PAQm\n8Liujq9iX8T99lpQK2MG/8JAOCUTPVrDwHx1U2QF9Oek9D5R40OK8x7Rg9jw\nGyveC+upvOMZDj13oGOZT5prxSJf+bqTfNbkPFJ+7I9uKF38H3t6UdlX2P7M\nD5sB1l7ToMqa9rB/fbCkPUu4L+yAko+L2z1TWPti0I6fuVwhetySVRh4M8uG\nZnbtzW10xEwOq36N+H1EGegxQvqTiLaSMxkbuvRiuefNycJqoZUiNehbs5yX\nYT0n8J7EMcLaqXwoYt40V3Dsrq6qr3THYRjxPuJuxR295kl0JZ8pzEM/0t17\n/oz3jfrgDSLkTQtaqZonnab4El9jaXchBVg9jTXoHG0l/+H3VjNG/SvlrhI3\n7OfZ\r\n=0zxR\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDG0nEBMwqxVBfG9msis+zta5mk1VYahIPrJxjd8XqjIAIhAIyn3FPR8muNNGX/2ghKmXVKyvY5MjIhj1N7m91wKCvd"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "ainingmeng",
+            "email": "208877197@qq.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "ainingmeng",
+        "email": "208877197@qq.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1804d2l_1.0.1_1602636799470_0.8441693495978193"
+    },
+    "_hasShrinkwrap": false
+}

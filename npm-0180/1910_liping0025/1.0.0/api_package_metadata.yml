@@ -1,0 +1,44 @@
+{
+    "name": "1910_liping0025",
+    "version": "1.0.0",
+    "main": "ap.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "_id": "1910_liping0025@1.0.0",
+    "_nodeVersion": "14.18.2",
+    "_npmVersion": "6.14.15",
+    "dist": {
+        "integrity": "sha512-DcgBIWdc9A0zKmt+Vj1ZH96MzIp1i71eDNVv6w+d5Jjx3eCr0fzGhyqeCZWM3+Pudits9+uF9gJ7CgsxNmMuuQ==",
+        "shasum": "374aad146cbdab2ee42f9d2ffe64ba7b45ca01f6",
+        "tarball": "https://registry.npmjs.org/1910_liping0025/-/1910_liping0025-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 1507,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJhsBRzCRA9TVsSAnZWagAAK4wP/27+fPsDhFBhZfATusuL\nCL4CwgWGwMwtRJyNdTgXdCB0qV7TO10aigXWMhrJO4Ee/o/dH0F4Dno3gpd3\nMGqj2UuiOHJUgwFIrYx5cmRJRGto3sfDt5WAbhaGq71TYbO1Az+f6mANC6YH\nuyw3hv0Vy8G7aMhl1nmcMaRkqXUpfvkR/IpRSa0x76kAtF4jX6kaON5x+9xy\nPnB5V2H8cjSKvRR0iDNmt7gUW0/JfwW3kVRSF4CpqvwYYmKh+ZZzvfJZmlqB\nWq2/5WhkNtoNgGjTy2Lzm0PgalTZDFdIF3rtXYFDhgnE74GcsKZpJDgp5tqs\n6yZ3Aj1+NAZ16ZihTk2WKf9FvHkZpV3CECgJJdBRAyAJZoCgM2VsZF6U6x/t\niwM8GqSt3idFwEc5LDWT5PySJ8yzUsp2r9NX6SV9dphAOL4voAPHb/a/eXFO\n/ufP+gWg8EGT+Q6cCBM2FqQCsjbXRGkwmerxR5WkDN1xKylGDObj65WAMNH0\nrpW/4U/ZKB0RwH6J3PiX5wZ6tUMdE6gMQ6ySwkYYzfw3bsvjpwtBQjBo0k8J\nZAEhMOzIJFen5D+Xr1p/13Rgrp4AdrR7RjMf2QZiKHYyOqtxPMlLUQGx80SS\n/BwJ+dSXUGj47cHLdxlYLPfIiPrZ7dxArF2CYmx2z/OJ+zpyeHz4sKlEK4dU\n25UP\r\n=zDxd\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIEect6xab8V5OD+zWTlOrQtuAHgUycUj/JljUJFNRfrpAiEAuoA9zgMMjCpSV8aNCvnBlSEaDTpPeBWYlW6ah7SONDc="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "liping_0025",
+        "email": "867449421@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "liping_0025",
+            "email": "867449421@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1910_liping0025_1.0.0_1638929523120_0.8624522850835077"
+    },
+    "_hasShrinkwrap": false
+}

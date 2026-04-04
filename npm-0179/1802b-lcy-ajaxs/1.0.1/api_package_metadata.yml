@@ -1,0 +1,44 @@
+{
+    "name": "1802b-lcy-ajaxs",
+    "version": "1.0.1",
+    "description": "\u5c01\u88c5ajax",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "1802b-lcy-ajaxs@1.0.1",
+    "_nodeVersion": "12.16.2",
+    "_npmVersion": "6.14.4",
+    "dist": {
+        "integrity": "sha512-IwakjVj9KbJpYhI5HCbSL59KwOZB+6u7BCJEYFzCiEBs2scpD9MnGfQ/kGU1xO97yFM4ZUjXwLHGbmnbtEsjUw==",
+        "shasum": "849385fea71e61a0e37cc96a01bf3f287dfa49e7",
+        "tarball": "https://registry.npmjs.org/1802b-lcy-ajaxs/-/1802b-lcy-ajaxs-1.0.1.tgz",
+        "fileCount": 2,
+        "unpackedSize": 631,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJfMkr4CRA9TVsSAnZWagAAeAYP/A3WeKui0J/7QK17uSwa\nZk/r67zG/+JRnMZBWtVS385Pci0W4B5J1YwNnVPtgBiTHk0IYcZ4bXFgQXcv\nDsM3mbKpPDdhueZDWvdF2qImS/D4/fd53HcSl5CEOvQGioTaqAiRYIo+vEPg\nULI4gtxeXlt8RW6E6Af4+yBwCZ8AHEEnfxJaCHvP48ynXyCRTcj296jf4DJW\nylkigYYSR/RF4OhtD30OKSoakx+LhWa4uiM2sIUdjDITmUebYqyq0vvatiCB\nnoYdnkW5WBBGZP2et9WYjiAQEtxKtMn21vbLEooEyb1GJ5XkZCbeDKnGSDJ1\nYSeSMr7HpRJskYugMUt84ny12rGTMCETxCYsVS/oXKLGqBnk2M58069WxU+0\nEKcItnpx6s6qRG7vN8xgBzvzZ66csxAjGHWdDKSSLg4I7Xgo7bEFJEyqJRBu\nJ/qCszjtrFrcbkqUq9+56LFPHsKnQgNPbl8DWPWTpsQO2cODJ7q6X/eJkBO2\nhgkkNFgsy5N2IMlbhZKjNQSg7muTBGqvIkfXtVk4BApisr2E3t4F26zxOgmA\nHjRjXu9m/W0dlqtHeIBso62S+JDycKjNaYYyih96TdvfdojnCeL3rkd2muoU\nL1NTc5Po4w1IVf+iZkR/EvSdQB+Q3OT30ITf9sQDSNKdZmQwKzSODxQpBFqU\n9bxR\r\n=D2r4\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDUQfymGMPxcUga7pR07ashT9/GeRuulqOm+Jx9qGfFgwIgGGHqECkCL/KZxCfGScmfIspnF7PisDigOKBkzLAZtqs="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "lcychwwasd",
+            "email": "lcychwwasd@163.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "lcychwwasd",
+        "email": "lcychwwasd@163.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1802b-lcy-ajaxs_1.0.1_1597131511945_0.7428450723378779"
+    },
+    "_hasShrinkwrap": false
+}

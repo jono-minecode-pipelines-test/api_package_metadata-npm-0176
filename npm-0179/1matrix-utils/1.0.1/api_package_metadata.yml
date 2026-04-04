@@ -1,0 +1,65 @@
+{
+    "name": "1matrix-utils",
+    "version": "1.0.1",
+    "main": "build/index.js",
+    "types": "build/index.d.ts",
+    "module": "build/esm/index.js",
+    "scripts": {
+        "clean": "rimraf build",
+        "build": "yarn clean; tsc; tsc -p tsconfig.esm.json",
+        "test": "jest"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "devDependencies": {
+        "@chain-registry/v2": "^1.71.228",
+        "@chain-registry/v2-types": "^0.53.141",
+        "@types/jest": "^29.5.14",
+        "@types/node": "^22.15.16",
+        "jest": "^29.7.0",
+        "rimraf": "^6.0.1",
+        "ts-jest": "^29.3.2",
+        "ts-node": "^10.9.2",
+        "typescript": "^5.8.3"
+    },
+    "dependencies": {
+        "1matrix-types": "^1.0.1",
+        "bech32": "^2.0.0",
+        "decimal.js": "^10.4.3"
+    },
+    "_id": "1matrix-utils@1.0.1",
+    "gitHead": "8866e7afe32dcafc85100d0d629c072d4c40c3b0",
+    "_nodeVersion": "22.14.0",
+    "_npmVersion": "11.3.0",
+    "dist": {
+        "integrity": "sha512-VQUqaIt8bwJkP7wx52ijx4ZwfcFjnAIOL4Efd5Ng/kmEN9I7IQFaG9oTe0TYmBvTaYRtDCU/6Mt471X3/AA32Q==",
+        "shasum": "285742712f7f15e2e52ae60fc1bea4ac84fe1a90",
+        "tarball": "https://registry.npmjs.org/1matrix-utils/-/1matrix-utils-1.0.1.tgz",
+        "fileCount": 85,
+        "unpackedSize": 76852,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEUCIQD98fBnTG8egdleN2ZjgJ/6jy+aSUDcf/nq6EkixqnK/QIges46Q8zdRazBhYc0UA074C1V3cTEOkkTOlXLe/RJmFI="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "thanglesotatek",
+        "email": "thang.le@sotatek.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "thanglesotatek",
+            "email": "thang.le@sotatek.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/1matrix-utils_1.0.1_1748749255224_0.7008255774265146"
+    },
+    "_hasShrinkwrap": false
+}

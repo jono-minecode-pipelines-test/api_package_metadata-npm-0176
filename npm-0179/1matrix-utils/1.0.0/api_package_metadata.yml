@@ -1,0 +1,59 @@
+{
+    "name": "1matrix-utils",
+    "version": "1.0.0",
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "1matrix-utils@1.0.0",
+    "maintainers": [
+        {
+            "name": "thanglesotatek",
+            "email": "thang.le@sotatek.com"
+        }
+    ],
+    "dist": {
+        "shasum": "698d3b1d249329f2581a3849a934b35bdc11e096",
+        "tarball": "https://registry.npmjs.org/1matrix-utils/-/1matrix-utils-1.0.0.tgz",
+        "fileCount": 16,
+        "integrity": "sha512-qFTKXPDUkfUBjKGrOyOapg2PiCbrkmPFbuv2QjoIZtN3W+PP9CzsLq7j/fCCUzODVVxds4a++M01rH94VwYPVA==",
+        "signatures": [
+            {
+                "sig": "MEUCIGDBO1Acfya/eNyghmcfxKSPhT1hw61YWFtoRGrahP24AiEAnpYneFjOxaZILORP0KgtJPm0VXiCL/sitX9hcPUSqg0=",
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+            }
+        ],
+        "unpackedSize": 11531
+    },
+    "main": "build/index.js",
+    "types": "build/index.d.ts",
+    "gitHead": "846a752f8380d4901287d0b579cb99f2eeebfadc",
+    "scripts": {
+        "docs": "typedoc",
+        "test": "jest",
+        "build": "yarn clean && tsc",
+        "clean": "rimraf build"
+    },
+    "_npmUser": {
+        "name": "thanglesotatek",
+        "email": "thang.le@sotatek.com"
+    },
+    "_npmVersion": "10.9.2",
+    "directories": {},
+    "_nodeVersion": "22.14.0",
+    "_hasShrinkwrap": false,
+    "devDependencies": {
+        "jest": "^29.7.0",
+        "rimraf": "^6.0.1",
+        "ts-jest": "^29.3.2",
+        "ts-node": "^10.9.2",
+        "typedoc": "^0.28.4",
+        "typescript": "^5.8.3",
+        "@types/jest": "^29.5.14",
+        "@types/node": "^22.15.16",
+        "typedoc-plugin-markdown": "^4.6.3"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/1matrix-utils_1.0.0_1747031373718_0.2495682942318973",
+        "host": "s3://npm-registry-packages-npm-production"
+    }
+}

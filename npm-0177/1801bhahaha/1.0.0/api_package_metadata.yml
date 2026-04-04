@@ -1,0 +1,44 @@
+{
+    "name": "1801bhahaha",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "1801bhahaha@1.0.0",
+    "_nodeVersion": "12.16.1",
+    "_npmVersion": "6.13.4",
+    "dist": {
+        "integrity": "sha512-VEqTZJEIrjXejYI/jOGiCA8MZIqTwdlK1iA9BafJElE46HZUAKMrzo6a3eDEylAq0f8bzl+B2xuWvQItxkkZng==",
+        "shasum": "e1607966928b0e3193ea8188cbc033d8b78db738",
+        "tarball": "https://registry.npmjs.org/1801bhahaha/-/1801bhahaha-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 896,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJfDWhyCRA9TVsSAnZWagAAui0QAKTL4kEt3uNVFkGJT4HR\nk3dJS1VetGsQ/XIzUdJDm/Lrx7/vx42yOUMMfCJtyUizb3qtPViuA1S416LU\nK8qxvUT+IeSM7ZW0HV3n/OoCSU3GV26fL2O1u+WWajRkcaAPgtC+QIcwvyzt\n1RC0FjdH3pM8vCLJrXVEWd5ImLWUhuqYUvpPCT38zPGgxbikt2WvBeS0SOo2\n8ajyvdoGR4SIzRQ5Jo+Rbrh1Njr2VRAm+xL+okV2azpwS3Jr0ztnvzoi08tL\nC0lHpgfmCyVcyiFB08vyl78P0VqndQO89j9dzL5pHBb8MHXtKJaeVQ1Zmq3C\ngVQxTTD+GWmVc5f8q+avzRBrPQZYN+NshqZzFsoGWMpsREY68r37TWNpmc8e\nisrxdzKrrBxija1vgAlQ+QcLO3MOMqDO62W2DLhRxkG8a/Wc9ikbxan5K8bj\nxNXsJF7J7NV25I0tVImNxQeWFzMCa6dZ3KtLy40g5Ioxbu/jd3ai+85nfVDn\nXJMQDWeQto7S6KCa+MP6oheMCj348XU8JvUfJHpNojQHbB+Km2C4HwhwRaso\nje3uobmrQN37UEUvRfZunFwcKRcNULbkfLY2AaYaW/l2SiOSIhrn48o68Mpu\nvo0hxlmY6rIAYc/SgqwI2m7ozSWcaFgFpVh+ZEUFdcFIpejLRlVmzhtqfpWg\nJ3Gs\r\n=/nAs\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDI5Rv1oHav3TWUic2wIeS0hs0EMoH8jQoMl4gdmPBE5AIhALt7l6c/VTO1wY/Wla16Y09HHxXJsCjKHozsQVRBzX2O"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "shuaidong_liu",
+            "email": "459032145@qq.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "shuaidong_liu",
+        "email": "459032145@qq.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1801bhahaha_1.0.0_1594714225648_0.8885776320093444"
+    },
+    "_hasShrinkwrap": false
+}

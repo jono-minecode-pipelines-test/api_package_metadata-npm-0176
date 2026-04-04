@@ -1,0 +1,45 @@
+{
+    "name": "1lisqf",
+    "version": "1.1.7",
+    "description": "1lisqf",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "robertlewis52o5"
+    },
+    "license": "ISC",
+    "_id": "1lisqf@1.1.7",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-LzFtBdVMwsXBLDVvJZ1VdVGjFR237sZTKGig6H5AMRGVIUlGyuGL2jZDKqC1+BrcBNvPArzj3UhlFeC7F6o3GA==",
+        "shasum": "391afc30db8c14dd253ad5d6efdc724ab6c3e326",
+        "tarball": "https://registry.npmjs.org/1lisqf/-/1lisqf-1.1.7.tgz",
+        "fileCount": 2,
+        "unpackedSize": 826,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIFgcty7uKi9TMSuxlBdb6oYRiPLce7CV3IoeVbu2uyyUAiAcKSeMXJqXgVdAysZlzZzOn/jdimC3WvMcVrVHBYJMUA=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "robertlewis52o5",
+        "email": "robertlewis52o5@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "robertlewis52o5",
+            "email": "robertlewis52o5@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1lisqf_1.1.7_1683478648497_0.7816966170336876"
+    },
+    "_hasShrinkwrap": false
+}

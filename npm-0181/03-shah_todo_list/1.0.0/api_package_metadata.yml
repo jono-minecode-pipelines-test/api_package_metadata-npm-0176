@@ -1,0 +1,55 @@
+{
+    "name": "03-shah_todo_list",
+    "version": "1.0.0",
+    "description": "This is todo list project you can create your list here!",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "03-shah_todo_list": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "anosha"
+    },
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.3.4"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "03-shah_todo_list@1.0.0",
+    "_nodeVersion": "20.11.0",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-tcEl8fzPthH5oeqqBomNUVTPg0Hp0RAUgZbfi2fcWJSSXC5m8vh6+lT53HNHCVxVUrQBJzd6+6DlhOZXWUZHNw==",
+        "shasum": "31deea004b8ecc18ac6e4a887dc199162ce2767c",
+        "tarball": "https://registry.npmjs.org/03-shah_todo_list/-/03-shah_todo_list-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 14876,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQC94SRIirKHgRDrPrEUXkAXigsO8VcHmzYXuneYzQ8YRAIhAOhurPIqYOuaJ81JDg0BztXvfq8cCdr5iUh3TqcaqWs5"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "anosha",
+        "email": "anoshasyed18@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "anosha",
+            "email": "anoshasyed18@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03-shah_todo_list_1.0.0_1720363904264_0.9775267425123981"
+    },
+    "_hasShrinkwrap": false
+}

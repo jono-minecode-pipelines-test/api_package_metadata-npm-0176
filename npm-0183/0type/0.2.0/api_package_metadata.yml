@@ -1,0 +1,89 @@
+{
+    "name": "0type",
+    "version": "0.2.0",
+    "description": "ts\u7c7b\u578b\u5305",
+    "main": "src/index.ts",
+    "scripts": {
+        "restart": "rimraf dist && npm run build && npm start",
+        "pub": "npm publish",
+        "prepare": "husky install",
+        "lint": "eslint ./src --ext .jsx,.js,.ts,.tsx",
+        "lint:fix": "eslint ./src --ext .jsx,.js,.ts,.tsx --fix --quiet",
+        "lint:format": "prettier  --loglevel warn --write \"./**/*.{js,jsx,ts,tsx,css,md,json}\" ",
+        "lint:style": "stylelint src/**/*.{css,less,scss} --fix "
+    },
+    "keywords": [
+        "typescript",
+        "ts",
+        "type"
+    ],
+    "author": {
+        "name": "ruihuag"
+    },
+    "license": "ISC",
+    "lint-staged": {
+        "*.{ts,js,tsx}": [
+            "eslint",
+            "echo 'no error'"
+        ]
+    },
+    "devDependencies": {
+        "@commitlint/cli": "^12.1.4",
+        "@commitlint/config-conventional": "^12.1.4",
+        "@types/node": "^16.11.22",
+        "@typescript-eslint/eslint-plugin": "^5.12.0",
+        "@typescript-eslint/parser": "^5.12.0",
+        "commitizen": "^4.2.4",
+        "commitlint-config-cz": "^0.13.3",
+        "cz-conventional-changelog": "^3.3.0",
+        "cz-customizable": "^6.3.0",
+        "eslint": "^8.9.0",
+        "eslint-config-prettier": "^8.3.0",
+        "eslint-plugin-import": "^2.23.4",
+        "eslint-plugin-jsx-a11y": "^6.4.1",
+        "eslint-plugin-prettier": "^3.4.0",
+        "eslint-plugin-react": "^7.24.0",
+        "eslint-plugin-react-hooks": "^4.2.0",
+        "eslint-plugin-simple-import-sort": "^7.0.0",
+        "husky": "^7.0.4",
+        "lint-staged": "^12.3.4",
+        "node-notifier": "^8.0.2",
+        "prettier": "^2.5.1",
+        "rimraf": "^3.0.2",
+        "ts-node-dev": "^1.1.8",
+        "typescript": "^4.5.5"
+    },
+    "_id": "0type@0.2.0",
+    "gitHead": "def476bd4eb1c7aa114ec363e744f3f0e5f7b4b8",
+    "_nodeVersion": "20.9.0",
+    "_npmVersion": "10.1.0",
+    "dist": {
+        "integrity": "sha512-4bBJmMeXt7fgqyKjwV0a5gEoYbfx7+N/ctd766iFNHumlEeufCZqMFAiYapLWB38F9RPdd/HNwhqOcPDHKIGFA==",
+        "shasum": "6ea6748aa2901b121a2c8735d0c3d80ea0689717",
+        "tarball": "https://registry.npmjs.org/0type/-/0type-0.2.0.tgz",
+        "fileCount": 9,
+        "unpackedSize": 5801,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDSJLeWV+Y990S+QD1iUqsE1yuI6QGBtGRHEqaAZzuF2QIgW7XW+akV6weaZV+U0aw1rz5dkmaTWCV6nVX+JtV5Ms4="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "ruihuag",
+        "email": "3494242908@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "ruihuag",
+            "email": "3494242908@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/0type_0.2.0_1735270735891_0.7007217484069819"
+    },
+    "_hasShrinkwrap": false
+}

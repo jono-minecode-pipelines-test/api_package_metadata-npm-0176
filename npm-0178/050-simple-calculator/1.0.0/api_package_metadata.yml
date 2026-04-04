@@ -1,0 +1,53 @@
+{
+    "name": "050-simple-calculator",
+    "version": "1.0.0",
+    "description": "A simple calculator with TypeScript, Node.js and Inquirer",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "050-simple-calculator": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "inquirer": "^9.2.16"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "050-simple-calculator@1.0.0",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-mbCJJ2V+WIxij/2rxDS+HNfTu/4f7Dh0cjX0Qh/Jr6cgzqDxruv8khqSd++TEcOwoctTDg1ZMdaEpyvGUXbWLw==",
+        "shasum": "9ec089ef75aaddccd1b0c8c1af6a96610b9ec744",
+        "tarball": "https://registry.npmjs.org/050-simple-calculator/-/050-simple-calculator-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 14664,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIFGC6vxVMG9IcSkFpx6OFT9TSG8uv0YAqTWGYvRu2w3AAiAceCOSPJEoEmIWdCWuNENUcA2TOlaLUJm2CSUyqMg8tA=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "abdulrafey050",
+        "email": "abdulrafeyansari29@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "abdulrafey050",
+            "email": "abdulrafeyansari29@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/050-simple-calculator_1.0.0_1711105477685_0.8660101209251867"
+    },
+    "_hasShrinkwrap": false
+}

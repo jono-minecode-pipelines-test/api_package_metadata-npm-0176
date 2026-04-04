@@ -1,0 +1,56 @@
+{
+    "name": "074_studentsage_university_management_system",
+    "version": "1.1.1",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "074_studentsage_university_management_system": "main.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "chalk": "^5.3.0",
+        "figlet": "^1.7.0",
+        "inquirer": "^9.3.1"
+    },
+    "devDependencies": {
+        "@types/figlet": "^1.5.8",
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "074_studentsage_university_management_system@1.1.1",
+    "_nodeVersion": "20.11.0",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-61h7fMoSJfnroqrbQf97r3vOOM+5Ir17evBO5t7iCgLEtBlLEFBbu900IPillSgryl8hDdyH9qBtFWaeYum7BA==",
+        "shasum": "5b81446e9e20adbddb746ea617f745a476897e24",
+        "tarball": "https://registry.npmjs.org/074_studentsage_university_management_system/-/074_studentsage_university_management_system-1.1.1.tgz",
+        "fileCount": 4,
+        "unpackedSize": 35334,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIFToWYI9YmG3wB4oMk2K/n1qVUAJSQsPW5nwT6oyJKUCAiA6RQpsH1A074ZpaCZdUK5M/V9wTPE6zsqRp4s41Hh4pw=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "noorfatima2006",
+        "email": "noorf6873@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "noorfatima2006",
+            "email": "noorf6873@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/074_studentsage_university_management_system_1.1.1_1720011506140_0.4884731385720884"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,78 @@
+{
+    "name": "0gql",
+    "version": "0.0.7",
+    "description": "Migrate from gql tag",
+    "repository": {
+        "type": "git",
+        "url": "git+ssh://git@github.com/eddeee888/nogql.git"
+    },
+    "author": {
+        "name": "Eddy Nguyen",
+        "email": "ch@eddeee888.me"
+    },
+    "license": "MIT",
+    "main": "dist/bin.js",
+    "typings": "dist/bin.d.ts",
+    "bin": {
+        "0gql": "dist/bin.js"
+    },
+    "scripts": {
+        "build": "tsc",
+        "dev": "ops/dev.sh",
+        "test": "ops/dev.sh && ops/assert.sh",
+        "release": "yarn build && yarn changeset publish"
+    },
+    "dependencies": {
+        "commander": "^9.4.0",
+        "glob": "^8.0.3",
+        "typescript": "^4.8.3"
+    },
+    "devDependencies": {
+        "@changesets/cli": "2.24.4",
+        "@types/glob": "8.0.0",
+        "@types/node": "16.11.59",
+        "@typescript-eslint/eslint-plugin": "5.38.0",
+        "@typescript-eslint/parser": "5.38.0",
+        "eslint": "8.23.1",
+        "prettier": "2.7.1",
+        "ts-node": "10.9.1"
+    },
+    "gitHead": "a117c21d6ffaa79fbd0a78e910f80699cd82dbe6",
+    "bugs": {
+        "url": "https://github.com/eddeee888/nogql/issues"
+    },
+    "homepage": "https://github.com/eddeee888/nogql#readme",
+    "_id": "0gql@0.0.7",
+    "_nodeVersion": "16.14.2",
+    "_npmVersion": "8.5.0",
+    "dist": {
+        "integrity": "sha512-KGLwEPghF7EvNwI8/ExjzIVN+awLeWuXZeeCn9mR3miXXtA/UcCmL7i1Nqnq1kTPSaz318gc7+6hQJFnjbMUyQ==",
+        "shasum": "6b45e37641c40237e130e971bf520bf366cab64d",
+        "tarball": "https://registry.npmjs.org/0gql/-/0gql-0.0.7.tgz",
+        "fileCount": 18,
+        "unpackedSize": 17124,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDMp2bh+YScHvcgvKCS+Ha0a+M8g2/50SMMnv232OOh5AIgbqjrSVsW4pwVPqomi26ZYMumFez3oxsjWyOKxRZ3V7s="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJjKdOFACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmoDiA/+KE6xtAfg7iyQIfmuK4YytSyRHhCHCNIzv5nv7gVOGqrorNum\r\neFvOTDOuw70dXzqyGhlvVUSG4L++iOgTIz/Nc+CRdGTO2CDrCe8X1NDym+KV\r\nIxf5hLUvYTq676fTfQgLiZrqhefLpHMtMq4dzkbLuvg/Rumeoa67zrNrNTZK\r\nO8NyD/rWREHOWWbW//LIOZTjouQutFdrmD/G8rb5LeeU1CuFfB+GEeek4z2z\r\ngZua0AWmKuIoA7ha/i9h8e+EgdhlUY3XjKS1HSJqHpVsIglzJ5sCAulZB+i3\r\nIkkQf+XhCfzOJyl9rQR2NRYEOSmIhAMyhCEhbhAef6HpS7XLf75CYG6yJ/Ki\r\nJpVk204L4PqUC7W/7WmUweFiWfnReABODRGbLWcIoGBV+nhJ3qm2vg6E56oP\r\nAk+Rd4FH52tyN1KXWcHp8/2XkzIfKN0QYJ77TLqxS8+5I4pxL7OnOEGawTVg\r\nffxFJ/8snN6L1VaJQNtCli/1VfsR+K2FkvUHmOXD9yrw4MkSlswnSiiVunnl\r\nK0Wq/N+k88E7M0xvtkA8owz+t+Ngb8ZpYxHAu+2XJ132YwYMEd+n4TDQyKHB\r\n29PSc6FQG4CcxjXcOmxXSMsoEyEuZ5vuiz6Qrlff8QqQ6gkT+PqT6WS72yix\r\nzoDGLYTPjlFHH7EH1FlDHHvaGfQ1orZSspA=\r\n=spYi\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "eddeee888",
+        "email": "eddeee.nguyen@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "eddeee888",
+            "email": "eddeee.nguyen@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0gql_0.0.7_1663685509215_0.23771554931171335"
+    },
+    "_hasShrinkwrap": false
+}

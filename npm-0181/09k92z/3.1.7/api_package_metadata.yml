@@ -1,0 +1,45 @@
+{
+    "name": "09k92z",
+    "version": "3.1.7",
+    "description": "09k92z",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "michaelanderson516p"
+    },
+    "license": "ISC",
+    "_id": "09k92z@3.1.7",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-5yxeNhD+/ABy4lTTg/kB5tQxvwF8rZrO0VATptLCEDRFeLqH7f/4Bl9WFuvezl0Dwh6e5CVH2Khh1llJspJPpg==",
+        "shasum": "93687b80021a94ada798bc9e0e3b80913f0c599a",
+        "tarball": "https://registry.npmjs.org/09k92z/-/09k92z-3.1.7.tgz",
+        "fileCount": 2,
+        "unpackedSize": 874,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIGujDEz0WsgOT3/gvtrNSczSbRy143Kp6vn6EQvcogibAiBZOhXMF3P68TUcYxlnpnhANZ28e0Sa4CG1yXjfYewcvw=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "michaelanderson516p",
+        "email": "michaelanderson516p@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "michaelanderson516p",
+            "email": "michaelanderson516p@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/09k92z_3.1.7_1683481078744_0.8025369561411231"
+    },
+    "_hasShrinkwrap": false
+}

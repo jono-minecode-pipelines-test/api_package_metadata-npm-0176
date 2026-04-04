@@ -1,0 +1,45 @@
+{
+    "name": "0916_zr",
+    "version": "1.0.0",
+    "description": ">\u9632\u6296\u51fd\u6570|\u8282\u6d41\u51fd\u6570",
+    "main": "zr.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "0916_zr@1.0.0",
+    "_nodeVersion": "14.15.3",
+    "_npmVersion": "6.14.9",
+    "dist": {
+        "integrity": "sha512-RPadf3peXLaBlxJluNwupCMhqRumksZNvuJhESLupcIIF1oggD2wsbtzlRtk7E9vf+GMr44AXlzSLHC2zv+qgQ==",
+        "shasum": "63537757db8b1297d76113e5aa333988dbc0acfd",
+        "tarball": "https://registry.npmjs.org/0916_zr/-/0916_zr-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 652,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJf7Ex0CRA9TVsSAnZWagAA7oIP/1FQ1Ces0S4hER0aKOJj\nrwDezHl+s+mOHtRTmwOzJS+YMY+NC3PCN+ypA7hBXjCX6Urnbc9KP/a7ulsH\nb+3gd9n8RVqyCP3fGFuvRxnDE9p5k0+MTgS/nLIqHWcrsq4I4bT7ps/NKPGe\nzyho7ii1P32152WiEJGT01WxmvdXCRRu53NV5b8Bxr6dBP75bCZWowEyLh3h\ncIMP2ZSnH99aPULAqtDHHLd982B3pOce7ZSHZo1lfu68IdASxI0qnFVaUcEn\nlxbLezVohcDC2RkltxbSKM5YWADxm6OIRN70jr3fIYyQMRffXkMCFcf9tsrf\nsD0jOCX4eO1lgGX2dSq8QaSMUJ4fy0KMBU9NEF8ryfmG8yhpgdQBeVBcibNu\nn72TBcRe62gdtA+5dr9+uTqGYh4OYhmC5G2e12oziOO+nVJMrdxVpf84F808\n/JuMV2M/T8bJmTKtAcNbMjc/zFe7KsLt6ROkTyhbiXBxtJZqL49Pdp+/nTi+\nMxG5HWSYhG17yWQOF/1jmt255OatUCVJz7u22pYLp57X5CGWXiYKiEFWbcdU\nyLntEJsobtmR4CzhLgYlVyLLog/+MO7+7WElb2PvwLN0AIqY1iwgif8VhHXF\nJN1ktB4GDxFGe9wG2RS/p61Wy67zX8Byh0+vPcrxVTiK3U09pUw3ScRUjI/o\nNHgj\r\n=RWgT\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDZ0fTQoVcNlcONJxF0iV7V2sXF5nLhRi4X/aaj12qFiQIhANBnFO0B0W7GeUL8lWS9r5eEandksI9kHI545QaxDHJC"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "zuorui0916",
+        "email": "zr960916@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "zuorui0916",
+            "email": "zr960916@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0916_zr_1.0.0_1609321588117_0.6827130775573174"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,72 @@
+{
+    "name": "0gql",
+    "version": "0.0.2",
+    "description": "Migrate from gql tag",
+    "repository": {
+        "type": "git",
+        "url": "git@github.com:eddeee888/nogql.git"
+    },
+    "author": {
+        "name": "Eddy Nguyen",
+        "email": "ch@eddeee888.me"
+    },
+    "license": "MIT",
+    "main": "dist/bin.js",
+    "typings": "dist/bin.d.ts",
+    "bin": {
+        "0gql": "dist/bin.js"
+    },
+    "scripts": {
+        "build": "tsc",
+        "dev": "ops/dev.sh",
+        "test": "ops/dev.sh && ops/assert.sh",
+        "release": "yarn build && yarn changeset publish"
+    },
+    "dependencies": {
+        "commander": "9.4.0",
+        "glob": "8.0.3"
+    },
+    "devDependencies": {
+        "@changesets/cli": "2.24.4",
+        "@types/glob": "8.0.0",
+        "@types/node": "16.11.59",
+        "@typescript-eslint/eslint-plugin": "5.37.0",
+        "@typescript-eslint/parser": "5.37.0",
+        "eslint": "8.23.1",
+        "prettier": "2.7.1",
+        "ts-node": "10.9.1",
+        "typescript": "4.8.3"
+    },
+    "licenseText": "MIT License\n\nCopyright (c) 2022 Eddy Nguyen\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+    "_id": "0gql@0.0.2",
+    "dist": {
+        "shasum": "2a064e0f48e174c3690f8a8599367ae7c3406989",
+        "integrity": "sha512-c6IQ3knxmUJUwfWc/ATfFsPeNP5UQtN8lVpEUO6oNkoX81RfuwQhlkjJ5BoPXU225yC6OhG4Qp9jJ3XrihpatA==",
+        "tarball": "https://registry.npmjs.org/0gql/-/0gql-0.0.2.tgz",
+        "fileCount": 20,
+        "unpackedSize": 13069,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIDZghkRg+dCpHjSgpgmXCaHZyuwHx06zMYs9gBbr/zpiAiEA7ad4tstTWYruBvPb2XJ1EYu5vdMz3+aX8enbEQFLwkc="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJjKIJQACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2Vmoxbg//RvDN2vCx26ki5gsDjvqg5CqF9urQ2WU2bRuM0hrhk0UpWVJp\r\n4hzefGOKakveKv/XAE5MxHJIiO8EHQ2qR3gq7hbLwGMt9MV6IEICIOW29a1Q\r\nh1+dLTAmgEjzhQ0JHDqBEQOghtRFVmDYu7/1+ljWOB4gyLrEmcjjprg2Cs1B\r\n5UlVpbYebegpbz8c6knDscNk4yDfpy5NBj38DbD5DdCkVCVfJLXewQ7Kdqy9\r\n0EqN3RzdoTeUzmvwnrNZhRP3qXGbSNmgUlmrfy5BkiXi/oDaVkStdui4rEPu\r\n5o0gszOdBFJIpYfI7JP730qN1w9GPHfr6wVDRi5dzyiTrOaUmwCTWXFPJj9c\r\nhW21oajQRycHhJf7z6LRCKcI1Ddpvztp80AtqvGWdth12bx3lSC0ratrxGNy\r\nG/Ks0OmftZVbjO6Nvo7o77Tj95zazEraNFpS89Orn0v7F2K8ktQbqQW2dmoj\r\ncH5MgAIM1hm/3qo4IzHfW2aE99vd1eSdN3sivG/YryFY20Yrx0dnV/3q9LjM\r\n0lm3cu9JWrdqn7e9DCTuyy9LZgaluAdS41oIJsD9jeAYh1qdtD2skwTAZmv/\r\nij2bZ9wabFSYmV2fCuQo/tRPcA625+UI98bTfs1buVVli8PGcaC5YIb0430n\r\n+LpINay17KH3a6CfXYXLh0rWflqqVrkK9c8=\r\n=1IPo\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "eddeee888",
+        "email": "eddeee.nguyen@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "eddeee888",
+            "email": "eddeee.nguyen@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0gql_0.0.2_1663599184127_0.5383816139734854"
+    },
+    "_hasShrinkwrap": false
+}

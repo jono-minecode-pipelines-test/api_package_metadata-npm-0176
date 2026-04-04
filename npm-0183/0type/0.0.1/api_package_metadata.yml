@@ -1,0 +1,95 @@
+{
+    "name": "0type",
+    "version": "0.0.1",
+    "keywords": [
+        "typescript",
+        "ts",
+        "type"
+    ],
+    "author": {
+        "name": "ruihuag"
+    },
+    "license": "ISC",
+    "_id": "0type@0.0.1",
+    "maintainers": [
+        {
+            "name": "ruihuag",
+            "email": "3494242908@qq.com"
+        }
+    ],
+    "dist": {
+        "shasum": "868eb9efdf611eec03676486f57e48c2b5ac5e17",
+        "tarball": "https://registry.npmjs.org/0type/-/0type-0.0.1.tgz",
+        "fileCount": 10,
+        "integrity": "sha512-YdeRvN8My3BYkVS29mGfULfUQz8AR2tgi0VlrmOcmaahzHm1QWDbvhHE4/UfB2NrI3KiwDzR8bTcUZ3iihFtLg==",
+        "signatures": [
+            {
+                "sig": "MEUCIQClrbqlxSbA2F9hwNWBp5ll4Y4fZijSkMZ3rFU4JWgSagIgAdczRVa9jzQcKnpXvI9MlVRixeesUhr7wwEPGjiFkJw=",
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+            }
+        ],
+        "unpackedSize": 5816
+    },
+    "main": "src/index.ts",
+    "gitHead": "aeca1fce31854508f8f7c52d05a12a45bd1260f8",
+    "scripts": {
+        "dev": "ts-node-dev --respawn --transpile-only ./__test__/index.ts",
+        "pub": "npm publish",
+        "devD": "ts-node-dev --respawn --transpile-only ./__test__/test_d.ts",
+        "lint": "eslint ./src --ext .jsx,.js,.ts,.tsx",
+        "prod": "npm run build && npm run start",
+        "start": "node ./dist/index.js",
+        "prepare": "husky install",
+        "restart": "rimraf dist && npm run build && npm start",
+        "dev_test": "ts-node-dev --respawn --transpile-only ./src/__test__/test_rh.ts",
+        "lint:fix": "eslint ./src --ext .jsx,.js,.ts,.tsx --fix --quiet",
+        "lint:style": "stylelint src/**/*.{css,less,scss} --fix ",
+        "lint:format": "prettier  --loglevel warn --write \"./**/*.{js,jsx,ts,tsx,css,md,json}\" "
+    },
+    "_npmUser": {
+        "name": "ruihuag",
+        "email": "3494242908@qq.com"
+    },
+    "_npmVersion": "8.13.1",
+    "description": "ts\u7c7b\u578b\u5305",
+    "directories": {},
+    "lint-staged": {
+        "*.{ts,js,tsx}": [
+            "eslint",
+            "echo 'no error'"
+        ]
+    },
+    "_nodeVersion": "16.20.0",
+    "_hasShrinkwrap": false,
+    "devDependencies": {
+        "husky": "^7.0.4",
+        "eslint": "^8.9.0",
+        "rimraf": "^3.0.2",
+        "prettier": "^2.5.1",
+        "commitizen": "^4.2.4",
+        "typescript": "^4.5.5",
+        "@types/node": "^16.11.22",
+        "lint-staged": "^12.3.4",
+        "ts-node-dev": "^1.1.8",
+        "node-notifier": "^8.0.2",
+        "rh-js-methods": "^1.0.2",
+        "@commitlint/cli": "^12.1.4",
+        "cz-customizable": "^6.3.0",
+        "eslint-plugin-react": "^7.24.0",
+        "commitlint-config-cz": "^0.13.3",
+        "eslint-plugin-import": "^2.23.4",
+        "eslint-config-prettier": "^8.3.0",
+        "eslint-plugin-jsx-a11y": "^6.4.1",
+        "eslint-plugin-prettier": "^3.4.0",
+        "@typescript-eslint/parser": "^5.12.0",
+        "cz-conventional-changelog": "^3.3.0",
+        "eslint-plugin-react-hooks": "^4.2.0",
+        "@commitlint/config-conventional": "^12.1.4",
+        "@typescript-eslint/eslint-plugin": "^5.12.0",
+        "eslint-plugin-simple-import-sort": "^7.0.0"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/0type_0.0.1_1701136260448_0.036663045845243936",
+        "host": "s3://npm-registry-packages"
+    }
+}

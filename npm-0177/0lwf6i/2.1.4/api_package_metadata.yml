@@ -1,0 +1,45 @@
+{
+    "name": "0lwf6i",
+    "version": "2.1.4",
+    "description": "0lwf6i",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "stevenhernandez25ar"
+    },
+    "license": "ISC",
+    "_id": "0lwf6i@2.1.4",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-0n80E+yqbvl6vJ9VTjo1QDja66oE8ZwOJX/+zgXf073wZ4DXtarGsUWRiDxboD+8r8iHawAp6McCp4iZoXm+hg==",
+        "shasum": "90964d101570eedcb4f05f373e88b41cba03cef2",
+        "tarball": "https://registry.npmjs.org/0lwf6i/-/0lwf6i-2.1.4.tgz",
+        "fileCount": 2,
+        "unpackedSize": 813,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDkopPJoRfOMZ397qCY18BZmPGBYE24hpYoXd1gfiBkeAIgLqnTBGg11WD+xu+ZR4+cpzyjwIgRlPXni6N2UxwrTvE="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "stevenhernandez25ar",
+        "email": "stevenhernandez25ar@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "stevenhernandez25ar",
+            "email": "stevenhernandez25ar@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0lwf6i_2.1.4_1683491266461_0.44736377586934917"
+    },
+    "_hasShrinkwrap": false
+}

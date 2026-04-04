@@ -1,0 +1,55 @@
+{
+    "name": "03ce40calculator",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "03ce40calculator": "app.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "Aamir ali shah"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "inquirer": "^9.2.16"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "03ce40calculator@1.0.0",
+    "gitHead": "fa18cbd7a7cf1b0aa7b2c135b158f586ac742a1b",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-jJC/qa5Q9/r4Igrf9GOzfxk529gDfBJz6nF4Cnj4ZQQdVzSeAjLDpCzKGos+mt+WTx6OeGNFERMvq7e3w8oidQ==",
+        "shasum": "286ee31e0d474984712f9435046d518f5856aaf6",
+        "tarball": "https://registry.npmjs.org/03ce40calculator/-/03ce40calculator-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 14764,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIGwxE7ZWL78yUVfdokWpN3L5A92ZdHg7OnrnRpRVu+PbAiEAzAOonyQPG8h+jGWcR+TgXs/VB+MfP+wYQHwhZrMyU+A="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "aamir_40",
+        "email": "s.aamirali91@yahoo.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "aamir_40",
+            "email": "s.aamirali91@yahoo.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03ce40calculator_1.0.0_1710926996825_0.20767442574282957"
+    },
+    "_hasShrinkwrap": false
+}

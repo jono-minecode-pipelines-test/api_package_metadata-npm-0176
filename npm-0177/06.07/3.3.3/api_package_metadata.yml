@@ -1,0 +1,47 @@
+{
+    "name": "06.07",
+    "version": "3.3.3",
+    "description": "",
+    "main": "main.js",
+    "dependencies": {},
+    "devDependencies": {
+        "ejs": "*",
+        "jquery": "*",
+        "zepto": "*"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "06.07@3.3.3",
+    "_shasum": "17af09279115f163be1e7637dcd11ebff213676c",
+    "_from": ".",
+    "_npmVersion": "3.10.8",
+    "_nodeVersion": "6.9.1",
+    "_npmUser": {
+        "name": "cqq1506",
+        "email": "981604737@qq.con"
+    },
+    "dist": {
+        "shasum": "17af09279115f163be1e7637dcd11ebff213676c",
+        "tarball": "https://registry.npmjs.org/06.07/-/06.07-3.3.3.tgz",
+        "integrity": "sha512-ZNsA3qVnhBU+uotzi1HAQqaSJtqfCQdZBbIVTuakq0nvCMVaHaPWb0KHb25aZCxJFBIsqwdeqNIN0VPNPMbKIQ==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIFpqYWoa4abMkSClXBHReC4EssiRiQh7VWZ+Xc6muAbGAiASPELNjWKgp2QvhLkk6iJ74sg6YfUekgX8/enA4ZKCXw=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "cqq1506",
+            "email": "981604737@qq.con"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/06.07-3.3.3.tgz_1496835965718_0.3491907655261457"
+    }
+}

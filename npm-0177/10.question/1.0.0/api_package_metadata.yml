@@ -1,0 +1,47 @@
+{
+    "name": "10.question",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "YosukeSato"
+    },
+    "license": "ISC",
+    "dependencies": {},
+    "_id": "10.question@1.0.0",
+    "_nodeVersion": "12.18.3",
+    "_npmVersion": "6.14.6",
+    "dist": {
+        "integrity": "sha512-9u0wKkEZPr6JYvxUuuxm8KiQBt+apQl2eaQNYdLBw0ozEWrSKWaSogW0ULdXB1xWsRBcqyvPjha20JOW5s97JQ==",
+        "shasum": "fa509e3d9ccdaa9804e38786c0aa0e7d72a55693",
+        "tarball": "https://registry.npmjs.org/10.question/-/10.question-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 550,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJfL5ZmCRA9TVsSAnZWagAAYhYP/RYnXY+jQ3WLNUYB/Mrz\nFVpfj/ysmz6/scalDUnqT1/mBVtvKX8nLWAQFNR3BeMLTT/ilaOlZDXyCnam\ngpCmfZ8YtYw6NWlj4HrE39Ylt4iILyiI3ftUlTbfAd6/DlHbAyhJ7kC1GbYg\n6c7p6pBO0gPkuMXAznQAslLxR2Qrc98vhF6SsXUb5lazI39SmxxuQ6ax5q+1\nWX9ouU8EnWAKVgu9/ZMV32DlW5DPPhNyOUdrFOqlKiBAX80kd2PF431cOR3t\nAMe3nzPqnOVv4hw4Y1aZT10OvYLIu/3UZENSre5BkO54LsPn78c9jWPhKg1y\nUrVFX90jXU6z7pcR9DeYOSjzRp5GBjV/MbTIKutU8sSQIPkSrCstZCnGVNaa\nYCZRx+L/p2Gv7oqQsIS/0kzMGGRTprjrxjmDCoP99u0av+l3YmjbbDCCigwb\nEf/eZhGNJcysS+PWJ/8gZn/rkjeuzSGXc5hcAD12vg1DVlI5fhJwpM3hInJh\nEk98nP3ia7JBpJOHZTejx6BD6GpJYejIXHBKpXzI5VpFQabgLm/IkE9IFer1\nDoN+oREGPnwgyBJe0y8dEDMh0rdsb8DaW8NLo7zD6x+zDtX1sJSUK68DNfeT\nwHvHDvYhbnBDSDZLPVrCJ8HZYEJ634ww3i4TcxXKxxbca6EGxxrdTdk8lRgc\nkdlP\r\n=6zeU\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCLL49aAGz66fHNg2g8N7WOz8nOABEVrkgAW0M7G2I43wIgWLA+qUoFdLUt197P3T23J9B/QBlbwcmfxYatu0IrKwA="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "yosuke_sato",
+            "email": "yousuke_isp4k@hotmail.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "yosuke_sato",
+        "email": "yousuke_isp4k@hotmail.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/10.question_1.0.0_1596954214160_0.6043982908567367"
+    },
+    "_hasShrinkwrap": false
+}

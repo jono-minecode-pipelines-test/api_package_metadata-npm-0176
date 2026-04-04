@@ -1,0 +1,69 @@
+{
+    "name": "1-passport",
+    "version": "0.0.2",
+    "description": "",
+    "main": "index.ts",
+    "type": "module",
+    "scripts": {
+        "test": "ts-mocha test/**",
+        "lint": "eslint ./src/** --ext .ts",
+        "build": "tsc"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/Baurtock/1passport.git"
+    },
+    "author": {
+        "name": "Baurtock"
+    },
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/Baurtock/1passport/issues"
+    },
+    "homepage": "https://github.com/Baurtock/1passport#readme",
+    "devDependencies": {
+        "@types/chai": "^4.3.4",
+        "@types/expect": "^24.3.0",
+        "@types/mocha": "^10.0.1",
+        "@typescript-eslint/eslint-plugin": "^5.57.1",
+        "@typescript-eslint/parser": "^5.57.1",
+        "chai": "^4.3.7",
+        "eslint": "^8.37.0",
+        "ts-mocha": "^10.0.0",
+        "typescript": "^5.0.2"
+    },
+    "gitHead": "fb5842209ecbf7e8287045e9e1bfa3786a2746d6",
+    "_id": "1-passport@0.0.2",
+    "_nodeVersion": "18.15.0",
+    "_npmVersion": "9.5.0",
+    "dist": {
+        "integrity": "sha512-4SIfsQWS3GwjobLL48YWiyBJHpUwrjbDrKmSygbTXUjTefq0ARX0M4zSMnxfwROdoJW1ltPCs//Ik45Pl7uppg==",
+        "shasum": "fd2e7379a3449d0542ddd7cbb4f56cebd626e4ca",
+        "tarball": "https://registry.npmjs.org/1-passport/-/1-passport-0.0.2.tgz",
+        "fileCount": 10,
+        "unpackedSize": 6504,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCk3x21hW9yQYui2BV8OALgtxf8RHOedh4jH00K1NEQjwIgGujF+ubbSqNrhUAfHWbyL03wBs+ZFa45ycuKSfkPpp8="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJkLpPmACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2Vmp7Pg/+KVgG7NF7E65OeUoO8UTPwRON6A4QzZE9cdRMNSV2YZyPrJxY\r\n3XJovIOHarxIogQRxVbicM06c43hx3ehXhpb0Us6UwBx6OPSXK73hPBO5bMA\r\nADY/5SN4jnKrbKuR4giPniQY/sze28FbevlgQOs7dha6zeu+KdE5D0xgsGzh\r\n3spwaBii9w2VGMFRAElXED3raImWXvxM0nih4xauubEDEs78cgFE3k8Ld4N+\r\n0xH9ac1zYg4iecTOC3nmqK2xTybyyUytptlwo1jfuzwFn0ZI47rRPSnOJan+\r\nQZtuYa2TeJLByUi7fV2kiEKH7SrU4LLe/LMpl7ZkNe+tF1C8jbbtSeIqzgnv\r\n+Lw03LmjsI7pZKw7Kw+p3czGwC9nk26YPOFgAwncK0JoNULD6YIeb3sYchmZ\r\neQRpo+eDcHNdk+uxyfElLUcBdmxTTOk6nbLvGqBMGeba32dnpqWAcGf/azNT\r\nOdK3gfbrFhaVSUbSvdJPCnKAKFUmqnhN/ACly4CXatuj/TPCtOnT+lm/yV4b\r\nB7CPVE9JoKzaq18UJPbGCLfoE+b//z8kinXfAdoX31KbY4VYycDdt2/KnA2k\r\nQm9wwETcM+cpl4w9PM2nG9EpJ5zd1vqQChQnUh/T2DwY8eZ08QyK18RZp+L+\r\nmKwzclVgCyXzvUv24yY38ZYZmikTxmtf7aQ=\r\n=PfAB\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "baurtock",
+        "email": "xabierrena@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "baurtock",
+            "email": "xabierrena@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1-passport_0.0.2_1680774118157_0.855719138610503"
+    },
+    "_hasShrinkwrap": false
+}

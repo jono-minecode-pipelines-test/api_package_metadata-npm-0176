@@ -1,0 +1,45 @@
+{
+    "name": "0v3bi2",
+    "version": "2.1.1",
+    "description": "0v3bi2",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "donaldbrown97bu"
+    },
+    "license": "ISC",
+    "_id": "0v3bi2@2.1.1",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-YgSPaTfga56oOmjQY62WCoHSg1aTzWOnYxyI1zzozUzWIsbPKZDfGVQRBTWHkGQw56KcTgNvxaw4anPZTlUcMQ==",
+        "shasum": "22dda98c1b7217627a9cae91fc0852f69ea10aac",
+        "tarball": "https://registry.npmjs.org/0v3bi2/-/0v3bi2-2.1.1.tgz",
+        "fileCount": 2,
+        "unpackedSize": 812,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCICAkAsghz5Lpc6FDOwoCcRt6byNgxiN0elkiaxcEZo8oAiB5wU/eqsM19u+YlnQC6DGGgi72ol2hUihOSr0aVNhVFA=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "donaldbrown97bu",
+        "email": "donaldbrown97bu@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "donaldbrown97bu",
+            "email": "donaldbrown97bu@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0v3bi2_2.1.1_1683483171109_0.3197911004808798"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,78 @@
+{
+    "name": "0w0",
+    "version": "0.0.1",
+    "description": "<!-- automd:badges color=yellow -->",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/ZaneL1u/0w0.git"
+    },
+    "license": "MIT",
+    "sideEffects": false,
+    "type": "module",
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.mts",
+            "default": "./dist/index.mjs"
+        }
+    },
+    "scripts": {
+        "build": "unbuild",
+        "dev": "vitest dev",
+        "lint": "eslint . && prettier -c .",
+        "lint:fix": "automd && eslint . --fix && prettier -w .",
+        "prepack": "pnpm build",
+        "release": "pnpm test && changelogen --release && npm publish && git push --follow-tags",
+        "test": "pnpm lint && pnpm test:types && vitest run --coverage",
+        "test:types": "tsc --noEmit --skipLibCheck"
+    },
+    "devDependencies": {
+        "@types/node": "^22.13.10",
+        "@vitest/coverage-v8": "^3.0.8",
+        "automd": "^0.4.0",
+        "changelogen": "^0.6.1",
+        "eslint": "^9.22.0",
+        "eslint-config-unjs": "^0.4.2",
+        "prettier": "^3.5.3",
+        "typescript": "^5.8.2",
+        "unbuild": "^3.5.0",
+        "vitest": "^3.0.8"
+    },
+    "packageManager": "pnpm@10.6.1",
+    "_id": "0w0@0.0.1",
+    "gitHead": "a73d492e9aef810648869f6b5f34c45bf5899aab",
+    "bugs": {
+        "url": "https://github.com/ZaneL1u/0w0/issues"
+    },
+    "homepage": "https://github.com/ZaneL1u/0w0#readme",
+    "_nodeVersion": "22.12.0",
+    "_npmVersion": "10.9.0",
+    "dist": {
+        "integrity": "sha512-BZK4lxv5GodThWvZ1Rx6QHoBIZojYGBI9Uk16VjMtYO5nqWJ5RCx/A2CbxCUEX4+uhypsMcyk0JITiJ7j5I4Qg==",
+        "shasum": "f5c6bcae6967bd142e6e48ad81a3c2b5626e7c56",
+        "tarball": "https://registry.npmjs.org/0w0/-/0w0-0.0.1.tgz",
+        "fileCount": 6,
+        "unpackedSize": 3700,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEYCIQCghDJJ9x4xPxUWoNPQGA8y5q362XBArnYozvfq8vGR6gIhAMiIVHQ4Siuug+T9+eTNRNBh9zlfD5p3kwc0hPv9ZqxE"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "yorksh1re",
+        "email": "ezreeeeal@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "yorksh1re",
+            "email": "ezreeeeal@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/0w0_0.0.1_1741934544171_0.5336038572266224"
+    },
+    "_hasShrinkwrap": false
+}

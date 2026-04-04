@@ -1,0 +1,77 @@
+{
+    "name": "1-passport",
+    "version": "0.3.1",
+    "description": "",
+    "main": "index.ts",
+    "type": "module",
+    "scripts": {
+        "test": "ts-mocha --require mocha.conf.js \"./test/**/*.spec.ts\"",
+        "lint": "eslint ./src/** --ext .ts",
+        "build": "tsc"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/Baurtock/1passport.git"
+    },
+    "author": {
+        "name": "Baurtock"
+    },
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/Baurtock/1passport/issues"
+    },
+    "homepage": "https://github.com/Baurtock/1passport#readme",
+    "devDependencies": {
+        "@types/chai": "^4.3.4",
+        "@types/expect": "^24.3.0",
+        "@types/express": "^4.17.17",
+        "@types/mocha": "^10.0.1",
+        "@types/node": "^18.15.11",
+        "@types/sinon": "^10.0.13",
+        "@types/sinon-chai": "^3.2.9",
+        "@typescript-eslint/eslint-plugin": "^5.57.1",
+        "@typescript-eslint/parser": "^5.57.1",
+        "chai": "^4.3.7",
+        "chai-as-promised": "^7.1.1",
+        "eslint": "^8.37.0",
+        "sinon": "^15.0.3",
+        "sinon-chai": "^3.7.0",
+        "ts-mocha": "^10.0.0",
+        "typescript": "^5.0.3",
+        "express": "^4.17.2"
+    },
+    "types": "./index.d.ts",
+    "gitHead": "ca2b40bdec0071ff88d0dce637716fbd997c6c01",
+    "_id": "1-passport@0.3.1",
+    "_nodeVersion": "18.15.0",
+    "_npmVersion": "9.5.0",
+    "dist": {
+        "integrity": "sha512-N8TofmJg24nKieL5or9WUCLZ9pJF4EGBPfouq8SzaA+guAgzU8fe4+ODMnyVW5YOe2pDNaDRUz/azlcrm4WRug==",
+        "shasum": "132b043032e255ee55743ba4d1c2b0673f181301",
+        "tarball": "https://registry.npmjs.org/1-passport/-/1-passport-0.3.1.tgz",
+        "fileCount": 15,
+        "unpackedSize": 6562,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIDC2t5NuHGFvj1lBv9BiFafK0nNxWeEE89pET12zhB6TAiEAs3gUXO7zWO1LGudkP8us7r9qKfaBwolofWwE0Afw7S4="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "baurtock",
+        "email": "xabierrena@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "baurtock",
+            "email": "xabierrena@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1-passport_0.3.1_1687286340770_0.7535228843325681"
+    },
+    "_hasShrinkwrap": false
+}

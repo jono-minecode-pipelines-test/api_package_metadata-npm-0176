@@ -1,0 +1,55 @@
+{
+    "name": "007-danish-currency-converter",
+    "version": "1.0.0",
+    "description": "this is cli based currency-converter",
+    "main": "main.js",
+    "type": "module",
+    "bin": {
+        "007-danish-currency-converter": "main.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "Danish"
+    },
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.23"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "007-danish-currency-converter@1.0.0",
+    "_nodeVersion": "20.14.0",
+    "_npmVersion": "10.5.0",
+    "dist": {
+        "integrity": "sha512-EF3YdMTOD2ipi6Pp+r32F4FNhLxUgtYqxqe7tbfAEk7T9znTqqRtqkPEbTlGiEA4CaapGLflg2BHAsDZY9N4Ww==",
+        "shasum": "7aab2caa0c87af533ffbddb5cd328d9e2fc83ca3",
+        "tarball": "https://registry.npmjs.org/007-danish-currency-converter/-/007-danish-currency-converter-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 15894,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIAaU3rOAZH84U2F8eTr8xViZQkZFnpmqZ8OEstBVr9rTAiBTPnHjYA+272cH8dartxSFMeHO8SOEDa/yUmByZs/wMA=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "danishnoor007",
+        "email": "kinzadani00@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "danishnoor007",
+            "email": "kinzadani00@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/007-danish-currency-converter_1.0.0_1718466629879_0.03668663394335914"
+    },
+    "_hasShrinkwrap": false
+}

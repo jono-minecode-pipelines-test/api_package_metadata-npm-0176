@@ -1,0 +1,56 @@
+{
+    "name": "00newtodo",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "00newtodo": "index.js"
+    },
+    "dependencies": {
+        "chalk": "^5.3.0",
+        "inquirer": "^9.2.17",
+        "undici-types": "^5.26.5"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "00newtodo@1.0.0",
+    "gitHead": "93c16937293d33ece294efbe6611bfdfd261d3a8",
+    "_nodeVersion": "21.6.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-FyjSKTlK5gXxKNrKQ25IbQdjoZ8QD0252qb4KFXNkLV6+pXQNNMr6FYBQf5bycAlgLQSIVr245FvfuKiZBse0w==",
+        "shasum": "49b14a6088148a44816ef805a040349097126fc8",
+        "tarball": "https://registry.npmjs.org/00newtodo/-/00newtodo-1.0.0.tgz",
+        "fileCount": 5,
+        "unpackedSize": 18335,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIAPPrg7ImHoc3eHtL4h1KoAe5o2WT0PYg1mBC/EMogrRAiA4mdA8Qov6HpcI0p56TbWU9LkGMCP6ELuozKU0yyRM9A=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "haroonmemon",
+        "email": "haroonmemon432@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "haroonmemon",
+            "email": "haroonmemon432@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/00newtodo_1.0.0_1713085317973_0.027135480909830756"
+    },
+    "_hasShrinkwrap": false
+}

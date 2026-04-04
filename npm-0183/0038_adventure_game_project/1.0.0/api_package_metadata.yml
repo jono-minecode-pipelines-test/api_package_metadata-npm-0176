@@ -1,0 +1,55 @@
+{
+    "name": "0038_adventure_game_project",
+    "version": "1.0.0",
+    "author": "",
+    "license": "ISC",
+    "_id": "0038_adventure_game_project@1.0.0",
+    "maintainers": [
+        {
+            "name": "aitech03",
+            "email": "afnanzagq@gmail.com"
+        }
+    ],
+    "bin": {
+        "0038_adventure_game_project": "index.js"
+    },
+    "dist": {
+        "shasum": "a1641fa5b10de59787fd2b412d7951f3ca085213",
+        "tarball": "https://registry.npmjs.org/0038_adventure_game_project/-/0038_adventure_game_project-1.0.0.tgz",
+        "fileCount": 4,
+        "integrity": "sha512-yQKvWIW68zmIdX/YDVS/whCufsoEfnmIJixBB/PFYIWq1YN50+af3yua/eiq2cmssu4LaXS4YfWVpIzWRRvJRA==",
+        "signatures": [
+            {
+                "sig": "MEYCIQCf//w78PEkOT8sCrZvio5S1/jcZ8qeQPAmIzv1L7AKUwIhAL9BT1XqU8s0XvYwUcon2DD5fkyTBH9WVTqlhRa+vbyy",
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+            }
+        ],
+        "unpackedSize": 27004
+    },
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "_npmUser": {
+        "name": "aitech03",
+        "email": "afnanzagq@gmail.com"
+    },
+    "_npmVersion": "10.2.4",
+    "directories": {},
+    "_nodeVersion": "20.11.1",
+    "dependencies": {
+        "inquirer": "^10.0.1"
+    },
+    "publishConfig": {
+        "access": "public"
+    },
+    "_hasShrinkwrap": false,
+    "devDependencies": {
+        "@types/node": "^20.14.10"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/0038_adventure_game_project_1.0.0_1720694618564_0.7187744699681786",
+        "host": "s3://npm-registry-packages"
+    }
+}

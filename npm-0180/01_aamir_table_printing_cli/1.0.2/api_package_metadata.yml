@@ -1,0 +1,55 @@
+{
+    "name": "01_aamir_table_printing_cli",
+    "version": "1.0.2",
+    "description": "this is table printing CLI project, user can enter any number table will be printed to that number",
+    "main": "table.js",
+    "type": "module",
+    "bin": {
+        "01_aamir_table_printing_cli": "table.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "Aamir"
+    },
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.17"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "01_aamir_table_printing_cli@1.0.2",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-wqGpWzQykKNXJFwsi5ke5Qd/vbhFszBtnRU8E6k9Z5R9DGpSefMaXoJZtxKWuKhMhJs88eY23jAli0w8Sm/t1g==",
+        "shasum": "7f146ba86bc6f21bc8cfeebe6a3a50c556f47d64",
+        "tarball": "https://registry.npmjs.org/01_aamir_table_printing_cli/-/01_aamir_table_printing_cli-1.0.2.tgz",
+        "fileCount": 4,
+        "unpackedSize": 14818,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCICG2Q0W/ZA/KH4J9C4xUa19ElHjxHUT3RfvP8sJEEr2SAiBah7c33P5dz8idU8VgYGXeNcJ/FJ9Bzy34mVuOl9LkNA=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "aamir222coding",
+        "email": "aamirm339@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "aamir222coding",
+            "email": "aamirm339@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/01_aamir_table_printing_cli_1.0.2_1717252477099_0.4340835418913265"
+    },
+    "_hasShrinkwrap": false
+}

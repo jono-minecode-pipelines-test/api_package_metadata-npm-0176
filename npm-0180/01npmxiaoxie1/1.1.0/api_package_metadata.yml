@@ -1,0 +1,45 @@
+{
+    "name": "01npmxiaoxie1",
+    "version": "1.1.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "01npmxiaoxie1@1.1.0",
+    "_nodeVersion": "12.9.1",
+    "_npmVersion": "6.10.2",
+    "dist": {
+        "integrity": "sha512-B+OSu7M9f8aM4LpZehL0J69M95r7BOHUnze7a2kkHXXljjvXaXgTxV3pbpzYGpFeTd6oAeLtYNcXiNEDqaxcIw==",
+        "shasum": "fdc35cd14d1ca8c8e734a976b7d4cc0406287387",
+        "tarball": "https://registry.npmjs.org/01npmxiaoxie1/-/01npmxiaoxie1-1.1.0.tgz",
+        "fileCount": 39,
+        "unpackedSize": 1971,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJgpTbCCRA9TVsSAnZWagAAEBkQAIwNQGFKTSpRfxHyL9AQ\nKXBt1j9C1c2ITl0HAATI6+yr4yaXGyp9lHMtqFwq0Kc1VanYmq98zVEqNAhd\nr4OmbBwW/D5Bj30JdzINlva4U0uYX+hZ2chl2zjhICXALhdBcDva8tmlG1+P\ndbxOEqoDDgTgSQelRveipPWonBNGdChq1dVnB++7bBzBg7rExtKMbu+JZs/H\n+DnH7kJUYLVjD2mByyq0vIuuUhcK6oi8JnLnIO9DpRW5yRnNPm0j+DCJzjrS\nmpcYlcLM4GuydUfJpiYF2w/6c9esW6mRB600kfhd805lcPbm3Ul9jk9fB+PQ\nVUYwFiMjdNXUlFT0trfkPp+Pxnm+T+L1HYAFRGbGVcW3iPZGvxW8AlwL/jRu\nPly6b4NvGBEXv9vDuXg8X1G5d1cP5MgkusT14YM9on/Xb2YBkNT101+7FJx3\nBv83fqIHfrd/UOLlE4NYRYseIY8Y2+pXtMHBwzP3qyWrwkpOzCkawUHBtcYf\nLdxrmNM9z2vYP6YW1cZbzsYyBxWj1lwsu6HvT+sbE6rnQFqej1aQxwmXbq6V\nPvdXR8yQYyUiikwbNzlyfMDvklYIOJP8ImdTpkk7nACx2QMcQi0YcpiYCota\n/Ta0oCvr02IXsc6X3wGFrigDJR4oGwI104QDAfL+jM7S1S+67ycVCecVhpQz\nyJhp\r\n=Vjk7\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDOvCriceXZpTZbGu/vbwQSBsu6rsFgTOnE4SbkoxrzCAIhAKnrBVt9mKHjQNm4sVNYbZEfQ+ynsYdKyp6XmLbyKMtY"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "zlc008",
+        "email": "480253463@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "zlc008",
+            "email": "480253463@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/01npmxiaoxie1_1.1.0_1621440194441_0.2796114510230807"
+    },
+    "_hasShrinkwrap": false
+}

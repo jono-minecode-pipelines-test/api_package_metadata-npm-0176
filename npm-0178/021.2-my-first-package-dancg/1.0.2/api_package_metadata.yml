@@ -1,0 +1,60 @@
+{
+    "name": "021.2-my-first-package-dancg",
+    "version": "1.0.2",
+    "description": "Random string messages",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/dan33pro/my-first-package-danCG.git"
+    },
+    "keywords": [],
+    "author": {
+        "name": "DanielCG"
+    },
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/dan33pro/my-first-package-danCG/issues"
+    },
+    "homepage": "https://github.com/dan33pro/my-first-package-danCG#readme",
+    "bin": {
+        "my-first-package-danCG": "bin/global.js"
+    },
+    "preferGlobal": true,
+    "gitHead": "eb5f495a252b3fd05654acd9e45d208f8d19490f",
+    "_id": "021.2-my-first-package-dancg@1.0.2",
+    "_nodeVersion": "18.10.0",
+    "_npmVersion": "8.19.2",
+    "dist": {
+        "integrity": "sha512-mjnim3CamVEcb9vl85RI7M6hjm1YJ8f2SyhoWSGsRxLe2jaX/jXi9rn1keqBFABvo6aPleOGEPu9RfIiOFpA8w==",
+        "shasum": "968844359764714de0f85b6916d2c1ba50f1b366",
+        "tarball": "https://registry.npmjs.org/021.2-my-first-package-dancg/-/021.2-my-first-package-dancg-1.0.2.tgz",
+        "fileCount": 5,
+        "unpackedSize": 4998,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIAPKNSr9EvtuQzeiVlR48+s1cH5yK0XH0FI6X6N6nop6AiEAx3f77m1vIDhIlCPGLT0j778MCUSdcySDTqr0j6A0ako="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJjPWYUACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmqTRg/9GeIOKE5cD1U0LDU4WdUU3KzDx406X13RrDNO/qD/qZe79Kcq\r\nLw3oEWc84Ec0qy0myc2/NGCZx/cSUWViRGVD6VtrRufoP4Tsbo0LlhnfTG/H\r\nh/GH7T57k4XzpYgM+T/mFeUwzVbqtHB9To+U9HwWDKOUhrgdWcqnSUFhK2lK\r\n7vIwWEgY33Bpwujxzb3TRl1cNWbu2CwDfS3OZjuXSFCPRKOCsvbYgi3qELAg\r\n3JFYSceluUgRTrk/B47RkL3OCq2/7VODMJHvjykGjzdQIk4lADnYH0bybaMa\r\nJXEk0Ijp16JhOFivcD07R4FzJLvvifrN8MLLDx4htAp1Oo7tjbrsvtEv2l+j\r\nMabA2WFH45SMXq8dBznH/G3z/KSnoeeY1mx8Zka9RqJ7eMuU6vD+t93mAiN3\r\n2mgrJl1eSkTdWJezqso7u/iQ4U75f5DkzTwmUc79YWc0LrOVLUk6CrHDotl4\r\nR2YNfaZjrPvIWUeTKAdtQaMV1Jx6dNn5un+BR55oll1/keF+wGYnDbGywIpW\r\nZBbFC8nG8daD3NdFMp+4MgEcJqmogqktHbMn0g+XuhgPPZILW/tNgZk4unPA\r\nPmQvSrvjNtKz9Wr0lDB1S3mbt7Awvxjg2vPBuN7lfdvsvaN/xEBODvRYOLC2\r\nHsd2/IVBA3Ew8lRRNa/TxS/cceiqTFo9fo8=\r\n=xNKc\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "daniel-cg",
+        "email": "dan333pro@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "daniel-cg",
+            "email": "dan333pro@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/021.2-my-first-package-dancg_1.0.2_1664968211924_0.7890913384813703"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,53 @@
+{
+    "name": "0255jvzr8g06f4v9",
+    "version": "1.0.0",
+    "description": "Package 1",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "npm",
+        "package"
+    ],
+    "author": {
+        "name": "cahyanogroge37"
+    },
+    "license": "ISC",
+    "dependencies": {
+        "yotzyan": "12.2.0"
+    },
+    "_id": "0255jvzr8g06f4v9@1.0.0",
+    "gitHead": "9d76ada91e097c6d67f5448f51634ea929929570",
+    "_nodeVersion": "21.6.2",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-x8BYLVbL24OQ1G2ZKa/OWtwbJ32MAP1wk9aaXdoLRg8J9F005dMZ4YAC5Q0VBmkXPViETZxihHibBRY9VFdf8w==",
+        "shasum": "22d5a04768c9ef3129ae0a4349ea6bd2a04ce487",
+        "tarball": "https://registry.npmjs.org/0255jvzr8g06f4v9/-/0255jvzr8g06f4v9-1.0.0.tgz",
+        "fileCount": 1,
+        "unpackedSize": 329,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDdIorkVhVZ7Dh7w7ikUmRqvAyC4iYOsBPxxFU0sJCcCAIhAL0PH4GnnAiPxj7A+wD7Z9RG9CIu+ANZXdvzVhWAH6X+"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "jakabun94",
+        "email": "jakabun94@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "jakabun94",
+            "email": "jakabun94@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0255jvzr8g06f4v9_1.0.0_1715268246456_0.673932781878519"
+    },
+    "_hasShrinkwrap": false
+}

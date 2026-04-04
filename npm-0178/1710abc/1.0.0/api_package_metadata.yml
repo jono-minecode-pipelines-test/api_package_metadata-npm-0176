@@ -1,0 +1,45 @@
+{
+    "name": "1710abc",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "1710abc@1.0.0",
+    "_nodeVersion": "12.14.1",
+    "_npmVersion": "6.14.4",
+    "dist": {
+        "integrity": "sha512-j9fTP3IMvHvz1J5/T3F1Bsxb08IHp3GrzPGsVWTMtAUVHwsEQ8J++I314wzs7g7aC8tPr+MwIFPPDcNy6eAzKg==",
+        "shasum": "cb36de317ff058e95318331755f13b27c99742c2",
+        "tarball": "https://registry.npmjs.org/1710abc/-/1710abc-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 251,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJemXNMCRA9TVsSAnZWagAAVT4P/1azuSN8TWNFf6ZpYM66\nQ4cFVRW+a8E2DkPnewIKN3Y6Tb0KxwVZxVm0OBeXkVekBIHY6qxeszsEBy8U\nhzU0wO3r97xTRQiwTc1Ij5m7ajtQTFbY7bVrJ3bWmG0/IbNsUph5ItE4ze/z\nLa1GOHIllK+yo0Peir93MDN2gWcijljdbmeXccYKpz9OEdPtgxZ9WQ8BBIiq\n5CSWiNA2rjPyXySOuiXvVgK7XUcqkWaeRv3mSkmC/FqGBQIPDHl3xSe/6Wa5\n+iPhUe6F+ijIEMQX8wd+EcG2XCwUoIy4gXxaHYxLOwcp40rNDliZdYtwUT5o\nsAzlrtsgU2JWz2+lBbb9RRlWvXF/kzqu8oA2H6QKpautzBb0akUwFY0ZP/5f\nIMOuf04c/Opqlbw3pi5hSdQFEiclZD+moyQgdM0j9dYOtba4CDdYFi4PGi9i\nusdRfFlYpLElOGDi1y19IIifIhxvbBSd2kRGhYkom258marjDKewjk7hwP1f\n5FdsnsHk1bKn5f1LT5C+AhI11K3s6eEKV+I8nPOeKEe+1Ord8trWUXzncccL\nLmKs7866vRamILXrZlAt7XV9foc6OM1bw57FOF6gWZJVlowNY/J77yme0lOr\nPPjfPRTGLEsRBFM2nhuQKj+kPdczYelZVMFl73GGZ+0qCLYyEr2iW1S7V9nV\ncWSU\r\n=bvfL\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIHY4UVPNrIqMYgQN0PbxtOZpUAvxlF+Swupl5EslfAqOAiEAmTvyssHLyTSgA1ZkZF03PpLjve92dHhidxTr9rAlTis="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "statticboy",
+            "email": "2573291524@qq.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "statticboy",
+        "email": "2573291524@qq.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1710abc_1.0.0_1587114828211_0.4137108891104784"
+    },
+    "_hasShrinkwrap": false
+}

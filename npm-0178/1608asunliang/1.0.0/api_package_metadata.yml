@@ -1,0 +1,48 @@
+{
+    "name": "1608asunliang",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "dependencies": {
+        "utils": "^1.0.0"
+    },
+    "devDependencies": {},
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "1608asunliang@1.0.0",
+    "_npmVersion": "6.2.0",
+    "_nodeVersion": "10.8.0",
+    "_npmUser": {
+        "name": "sunliang2002",
+        "email": "374573072@qq.com"
+    },
+    "dist": {
+        "integrity": "sha512-vJ9EjXXQ2ITGqVHwxHz6A+rFmc9ing71LW68NpB3yvPIrmFWmHvYodOL3eEI3U6MFVC6wwiZBK+WxqwYV3wuKA==",
+        "shasum": "8a664e91eba279d2002f5a01318bb05b06a53ced",
+        "tarball": "https://registry.npmjs.org/1608asunliang/-/1608asunliang-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 546,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJbuaP8CRA9TVsSAnZWagAAalgP/iDjacaQTSFNixTkK+9d\nJYPPFhNlm9YnW/1ZT0KRuwAg1IceDyZsbVos4+rXs4mdDz4xC09EV2lGgIwA\nCoWpLxz7x2DE8gGS2GNvD7l4YqXAFQGQYtVv3BtuSJMXYcAHyZT6PQXWy4D+\ntvUG97lNiOPEzFK2fKgKFTMuKmeevGNP/xWnr9pY3UoaZPZzMAeUlynhfiHD\nA2d8xTbQcDJkbyWBonpgXeWZRml11VEIaiuzEqG/sT0vfz/lRjsk3hz2BV+1\nHKA5PQRF7CrDuSA5BXrReTQtrEk6wW56mmlQMXytITguRp5xo4ZBqCFmKCYM\nxZbxTXHyr6FQyrUjgTxGDBQGFHZ2bu5XibSC5Gsfx8aBFnqk5YZa29pUuSti\n3tPB8iCGmoimHKlLjOOa9CqvBa2MsoGWfBBqZrl9QF0Y75hGp8/W1gknkKIJ\nzHfoJdN9UTZCgKdLkcZAh+ysYK9LQSYiuerbzlNJuoyBGZArsCEWqAiXSxWo\n2hb5aYmDMNo4Z5jnJCdbVDpEYG62v70rHS54BLsiAlkZ/NUAdY8Z0Q9VIlld\nOQyJESDtVcc8PgGzVnTZd572uI0EUaAFHnCBME9vIszp+CcKCqiYMI1c3euj\n8wZ9in6OY0MR6H4bbTOse0yBM0dlSYTzNIeqdBwH0yQpHrv0OH2OxYwkYy85\niP5W\r\n=rGOd\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIEv/b+LVp34fQL6iCEhLCQjMxDsMSPTEs8wI58Csc/gSAiBaJOLhfwIfFwrsO5RuxGpgkcln9L+Vas6zCSrM3PRIBA=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "sunliang2002",
+            "email": "374573072@qq.com"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1608asunliang_1.0.0_1538892795901_0.8322000458882035"
+    },
+    "_hasShrinkwrap": false
+}

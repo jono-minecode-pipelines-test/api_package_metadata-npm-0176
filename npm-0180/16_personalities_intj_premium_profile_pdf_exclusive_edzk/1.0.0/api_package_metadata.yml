@@ -1,0 +1,47 @@
+{
+    "name": "16_personalities_intj_premium_profile_pdf_exclusive_edzk",
+    "version": "1.0.0",
+    "description": "16 personalities intj premium profile pdf  exclusive",
+    "main": "",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "16 personalities intj premium profile pdf  exclusive"
+    ],
+    "author": "",
+    "license": "ISC",
+    "_id": "16_personalities_intj_premium_profile_pdf_exclusive_edzk@1.0.0",
+    "_nodeVersion": "19.8.1",
+    "_npmVersion": "9.5.1",
+    "dist": {
+        "integrity": "sha512-PfMo6Or1yK+uDGo0YY5Mo/uMEVFlLQrryHgXqFUxQdFfVJk/uUXTEuHY96gRUfKDp4Z0jjKj6N42LBSMDLpfQQ==",
+        "shasum": "2553260de6c6120c6058ef111cba53c8865e1a8d",
+        "tarball": "https://registry.npmjs.org/16_personalities_intj_premium_profile_pdf_exclusive_edzk/-/16_personalities_intj_premium_profile_pdf_exclusive_edzk-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 2574,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIEPIcjosTvhefONNDKTrtY7FxJkeoh9Rm9ZSrNjaYLi1AiAXv26AUEmXcDF62tZI4LZ2GNB1e152sKf4gWQxD0EhjQ=="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJkMCBVACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2Vmo5iBAAlHIYZKdOhZ2r6Q8+T9y/C3bh7TudZlbf5LeYk2eqT+hzlJHN\r\nTJsOy9SyjjKXD6QQQopccCqNvoIaKRMWd44d66VRbWj/vOHr+u47oiRb9sYu\r\nHyIgcPiShIcs2VrFEz021kH9FhXw6xG7eEvDCbjmDaWaIOklgA7zJpqFaNjG\r\ncVUCws6GmOR+HMO/Kuuej81UuUmCpcxZaro+tR4jLankDaxZTf4J+6HZexOm\r\nZqZHxYbm5y3exzuNUStB0hjCEHiaMSGDrRNssbaDBBlbtvcoCuSa8oSPH6XN\r\niSzK/RHxetYWSFupaGT41uL/MCfwkgEJ/7WyMp6DxJEmaV1CAtocdri0LrIa\r\n5ZETY+yv5FDZzQe1lWsnDYUtIS+fpTF6IfhRhY5NrHOvR8TjYZf3HLTmScgs\r\n2TvkDNAjXeliiHGL6wkeCBViyVOLRsiND2RID1bRUMwY31B2Cf8d9uQl6Ktg\r\nUrfk+X+xZdNqvYbsvjk5D9Mmm+31mSS7tMy+LDb1+UjNs3PT3/EhMQblT5cv\r\nRlE4RLhsCsXxE5kEJfC0KizZaQJZIZhflVz1b7Vsbrh6fDofE69H3gPLuwxD\r\niCsXfLTbiWP/CqSyM7DSLkJQn0qKyfwl3bEMiqXI6gcS5R3cBoDnNpizVd2d\r\nw9rJflD2z5RFQSaZFWPyFk+R7sTWVUNFNj8=\r\n=CAJc\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "sumpdicrichi",
+        "email": "Fetinipebeb@mail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "sumpdicrichi",
+            "email": "Fetinipebeb@mail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/16_personalities_intj_premium_profile_pdf_exclusive_edzk_1.0.0_1680875605077_0.7652536917729087"
+    },
+    "_hasShrinkwrap": false
+}

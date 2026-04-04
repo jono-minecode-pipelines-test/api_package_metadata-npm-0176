@@ -1,0 +1,41 @@
+{
+    "name": "1605whb",
+    "version": "1.0.0",
+    "description": " this is a demo",
+    "main": "node.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "1605whb@1.0.0",
+    "_shasum": "e8d5ef249d04fd9e53ffcc56d5c90aef2cff7886",
+    "_from": ".",
+    "_npmVersion": "3.10.3",
+    "_nodeVersion": "6.3.1",
+    "_npmUser": {
+        "name": "wuhaibin",
+        "email": "441661191@qq.com"
+    },
+    "dist": {
+        "shasum": "e8d5ef249d04fd9e53ffcc56d5c90aef2cff7886",
+        "tarball": "https://registry.npmjs.org/1605whb/-/1605whb-1.0.0.tgz",
+        "integrity": "sha512-x6HFNAsWJPqrQ5kWXjXmJSAgbWVjJAcIWhSsxaHHWoBJiSaH7PI/J8URzB61MGYSsyLPkoozvVRv/Zuvc6I1wA==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIEiW121KxBFVsFiCV0fyTbQtpPZpWhlP15R5apMaD6GRAiEA3L1cTqlpEyw11PIi8qnkmpWXrJvzDAjmnklw1QVUm+o="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "wuhaibin",
+            "email": "441661191@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "packages-12-west.internal.npmjs.com",
+        "tmp": "tmp/1605whb-1.0.0.tgz_1472894898731_0.38117937138304114"
+    }
+}

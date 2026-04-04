@@ -1,0 +1,55 @@
+{
+    "name": "1029921etest",
+    "version": "1.0.0",
+    "description": "atm machine",
+    "main": "atm.js",
+    "type": "module",
+    "bin": {
+        "1029921etest": "atm.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "BILAL"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "inquirer": "^9.2.17"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "1029921etest@1.0.0",
+    "_nodeVersion": "20.12.1",
+    "_npmVersion": "10.5.1",
+    "dist": {
+        "integrity": "sha512-6tkWOq8U9Dxx8kEaxm/G9gI0KTUUGl8zKKYczEsSlaqrtCsT5fO1yuBHJ29rV22nM2zbZggwK9j4f++y4s2mgw==",
+        "shasum": "30473f0cfe9c1b46d0591b8deb40d1a0674dc71a",
+        "tarball": "https://registry.npmjs.org/1029921etest/-/1029921etest-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 14826,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQD+SqvrhiMNg/DdOMhai9IhndA/m9A5TH8/2ANfBcoMsAIhAL2y291ksos5apt13E5tmzmz8Z5d3GZkz90GXgY+RfhN"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "muhammadbilal2024",
+        "email": "bilal-khan2012@hotmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "muhammadbilal2024",
+            "email": "bilal-khan2012@hotmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1029921etest_1.0.0_1712358442241_0.15065693954514492"
+    },
+    "_hasShrinkwrap": false
+}

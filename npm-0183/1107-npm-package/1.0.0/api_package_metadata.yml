@@ -1,0 +1,45 @@
+{
+    "name": "1107-npm-package",
+    "version": "1.0.0",
+    "main": "logic.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "_id": "1107-npm-package@1.0.0",
+    "_nodeVersion": "16.13.1",
+    "_npmVersion": "8.1.2",
+    "dist": {
+        "integrity": "sha512-bzOoTBSs6K2VFsxncmVeAeXeYGG5E0ajwi7nOAmKDb8YAEzbiSNq8STc7MxuMhib8ruB+qj/xn2W9ZEUWCXWLA==",
+        "shasum": "23780727dc018fd14dc9bb014eb15f321981c6ec",
+        "tarball": "https://registry.npmjs.org/1107-npm-package/-/1107-npm-package-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 266,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCh0luW12bT/XLmBu1Don/dQcQWaI16vJo/a2dvFc5B7gIgLZOdwZZSlEjww7UThsztJEZps5qyv462HfNCfQGrP7w="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJiWjjsACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmraKRAAigOxjrwxBTczK/LkHpBRJi85wZaAjGT0mg2pYv0tyjEqmFNx\r\nhjuiU0YliLu2Y1rKMh/oBAKZiWv2C+gYKDTvkNzJ+yq5cnhOMcqT5IWqlD2j\r\nNFYAhrvJa46314cTdpoyzA9Hh8kjlJGG6EWYVseusGKsZ1o4dBJRWsAOwVSp\r\n+o67u69rloYGvD6spdWbFSjhARwOqKiNhHRqfREk4Zk7TJEW5EAiokA/0pUM\r\nDRwJh5X/kbwzycCsMxDuua/Wq/i0hi+Ii6reRk6yTFNhLIsqgXjBP2w27A82\r\nCdrQzneGl3W7GOG34DXFQFvuPgvzhiaqEBMlVZXtBAS0n+QnhrQXM4iiWymH\r\nPiHInXlc7LHktJAy/1YSSm+ivTGGpNAydsBu2EMbc13XVG/4tWaiR2r2j5L7\r\nHWsigCkja+St53iLuJkznZCdmqKw7JDk4I7wcepq+uOdFJJRUOLX6baDVgqt\r\n5HPJoNEA4j7O5h3+kiueYsGCg2stq8OmCyJSuH8FR96dFqZPOySpz+YMAnlL\r\nRrt04wZuOJ1k8iPJ91Tt7TrafE/iPI5KHHddYUaoodYPU3D91XHFyVknGAPb\r\naQnWjB6ocXe10K5Chw5KU6ozDoQyajTsZc1MymkeS0KHh/Fqi3SIrZs0xh1h\r\npFA5IHd1xdmp5KVmEhF7eENDpab5Sz1SR+A=\r\n=E2kg\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "vinayak_thete",
+        "email": "btthete@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "vinayak_thete",
+            "email": "btthete@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1107-npm-package_1.0.0_1650079980292_0.5934280683977822"
+    },
+    "_hasShrinkwrap": false
+}

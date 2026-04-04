@@ -1,0 +1,40 @@
+{
+    "name": "110",
+    "version": "0.0.2",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "iio-codes": "^0.1.1"
+    },
+    "_id": "110@0.0.2",
+    "_shasum": "1c67233b5a600b5ab982655108826f3476a002c9",
+    "_from": ".",
+    "_npmVersion": "2.1.9",
+    "_nodeVersion": "0.10.33",
+    "_npmUser": {
+        "name": "iio",
+        "email": "h-@live.se"
+    },
+    "maintainers": [
+        {
+            "name": "iio",
+            "email": "h-@live.se"
+        }
+    ],
+    "dist": {
+        "shasum": "1c67233b5a600b5ab982655108826f3476a002c9",
+        "tarball": "https://registry.npmjs.org/110/-/110-0.0.2.tgz",
+        "integrity": "sha512-ar4n25MMsAYfNZH4mGs03v6om5igaBh8ILHrjtotX2aAk+H5Hhfj+JsJ1OGFDa+KzcorS8Vt1ukFk3mqLRuyXQ==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCdlxfofT7qBcMAhM/aBV2SYf+y0JXK6MdCI1WIlShzygIhAN3y6+gcJJ1ADuXB6nhZHcFoedLvVB6sZxi7L1lz/v8O"
+            }
+        ]
+    }
+}

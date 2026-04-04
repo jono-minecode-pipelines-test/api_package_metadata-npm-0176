@@ -1,0 +1,49 @@
+{
+    "name": "1234flamengo",
+    "version": "1.0.1",
+    "main": "index.js",
+    "bin": {
+        "1234flamengo": "bin/index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "sound-play": "^1.1.0"
+    },
+    "_id": "1234flamengo@1.0.1",
+    "_nodeVersion": "23.11.0",
+    "_npmVersion": "10.9.2",
+    "dist": {
+        "integrity": "sha512-bZZw8wnp/TsXKapWU2rsLJso6LWpZwEn75zyIMW+LzWlcdF3tCoYAAl8yeS7RzZju4CoIWhUckW1JT60XVU2KQ==",
+        "shasum": "bb62365ad63d7158f3c3320bcf9ba85425db5c99",
+        "tarball": "https://registry.npmjs.org/1234flamengo/-/1234flamengo-1.0.1.tgz",
+        "fileCount": 3,
+        "unpackedSize": 268333,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEUCIQCmLuzIhSL7bgKmTalZd+vI2ApJILC/nGCyzxPNX1ysYQIgB4YoHnV7bgMeagvG0HHKesXujCZsp72K9ZDRb+8oDOY="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "pedroazeredoramos",
+        "email": "nerdvader100@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "pedroazeredoramos",
+            "email": "nerdvader100@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/1234flamengo_1.0.1_1752868530766_0.5951688653916467"
+    },
+    "_hasShrinkwrap": false
+}

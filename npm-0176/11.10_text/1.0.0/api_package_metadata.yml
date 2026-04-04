@@ -1,0 +1,45 @@
+{
+    "name": "11.10_text",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "_id": "11.10_text@1.0.0",
+    "_nodeVersion": "16.18.0",
+    "_npmVersion": "8.19.2",
+    "dist": {
+        "integrity": "sha512-4qFJY8wwBncMp2hjRD6iObxdW17Eyx3uKbr8vAjk3psIwJOas6tHEsQgbj9OekS3l0wqqFpvVVHTOyig0KPNog==",
+        "shasum": "a7d17c11bcad10b4eb122febe0dd0e218df672fe",
+        "tarball": "https://registry.npmjs.org/11.10_text/-/11.10_text-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 1314,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIHV7+4tNm8DxPjFYDzYzj07ngH2IhXCmcmu/taiffCufAiAkAxiT29DWotcgSpqJ8j2XmioBoBX1F9L5ljj3gKzOAw=="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJjbPPNACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmoNhw/9Eca5PqBNBhVqCh25YUiF1jCWCkqL2zgs4OPfoq79rHgXsk4R\r\nXbUAPN25hn84ckoJxttetX0IKIqbje5cEfrmpZRgYWyE94DKWumxEEE8Vqbf\r\neNBvZkQ6jLPl2RYPzDSGisVTGBTZET5JD315sIt80yYOj+eD7cEUHSrk+jIm\r\nIlbnjSHDSKNrG8GxfAcTwYejW0KIgSVA7v042k/SxujUJ2JiHvngYOtZEZ7E\r\nkfhulsSi0S9uJA02iTU2tx7gyCbDWdyM1R1yOmAMdvDP9IcNM6iTvLezGliv\r\nK2IlCOfKdWZwgLfnIFxqCvriesPQWifhaaV5SRXxcf/ZYegqNFPBDN5Yx7a4\r\naYXdj8G4aG4w1yQTlGlW358g+3s4CbTTFCBJ5q3g20xXdgDZolvInc+ZiPzn\r\n8XnijOM3SNcqvCJpsOK8Pv5mFtqp95IDx54NOpmVEZ5TbONa6PQbmn6U2uCi\r\ngBHS8HxkJM03kxZd8mHhUHIHSLS/aMggqec5ysuNzLHy8zDT2a85xiA7fNjx\r\nSVqyhS6lDiAWfZ27oFwK0KiYKVV4dUdjd96YL7G93bLeDg34Geb55FkXDLFO\r\na5vCwG1tYMZEn3R+XavEKmoeMAWkpYGJXILHwKP/PgWYMhS7aIOr49l2DpEB\r\nLNkuhfBSdhCemIxMQ7JtUu/B+Bu7acbhaDw=\r\n=MGdc\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "ylh18235064535",
+        "email": "1239954907@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "ylh18235064535",
+            "email": "1239954907@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/11.10_text_1.0.0_1668084685153_0.2222984378710633"
+    },
+    "_hasShrinkwrap": false
+}

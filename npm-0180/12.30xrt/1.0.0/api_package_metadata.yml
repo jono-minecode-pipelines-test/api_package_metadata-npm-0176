@@ -1,0 +1,45 @@
+{
+    "name": "12.30xrt",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "_id": "12.30xrt@1.0.0",
+    "_nodeVersion": "10.16.0",
+    "_npmVersion": "6.9.0",
+    "dist": {
+        "integrity": "sha512-PYxSrzcrOaRWhwrFqt8yZbOD20phw4KyWQ158c7tELlC+2qYqTvaK47/r5FvqwvN9ITYU+KidFjwfv+6+vzB7w==",
+        "shasum": "ce82a199dd4ccba25608ee980bdedd85adc8c5dd",
+        "tarball": "https://registry.npmjs.org/12.30xrt/-/12.30xrt-1.0.0.tgz",
+        "fileCount": 1,
+        "unpackedSize": 222,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJeCUfMCRA9TVsSAnZWagAA9YoP/A1uWT+ulnhlqElm1gTy\neMLjzF8rsG18/UqV9xiIJQrj4RP9JZ5AW9im5eaBi+c3MpRH51Vl7Ib7NfO2\nz5LwvnNIg7WO2JK8qJYv5sMtC/9jR0OOXZ43xdcL2PO2nWEyvNKbUba2uwye\nLZDE5Ia7pL7+FqQii/nIfHasUsWLrpMR6pD8HDUHPsOH4BMq98HAYOmLDrQg\nIqr/9RvmV2iyJx7fFy61biDrz+gG+GYnm0HFdh/n4E6QdJIjC0n+aZFAgkgY\nY+IC0qF2hU4G6Lwh0rKbbL1AtS7ko/vTVtHmnWXMDOWfD1H8LYnM9a9sDXyl\n0MJcuuB1WQkAi/H+H/8royZXxDDijhTipytwXM0bdw1bL3199tvOZT+zbVXE\nTO64+PYNOmB4xiei1xQID8ZbZp1cGYOQQlz5WndMauDgvdF+2f7DY4yZYTcb\ne1UgPPSra1QyJvMg9hYjMnr53kTh9wypGv7uPyr/Tb2XOS6j267agvScy6+C\nhruAjkyrQ0DB3SzwR4KxT9WM7TYmtkgb04I3+W5SnrEcks36M3VbP6kQF0n+\nWpXAY3vilRWRi+30koNnfq/jiAewz8NAg8NhsCeUCAtbyHGkNtHaivjFi3MD\nWwS4hudBEvpnvyONJGo7dfdjh8v+EgTMBALR3xeTSISk4ZDSN4X7MUmxdF98\nGzVk\r\n=Edsf\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIDZBdT4irUed461olQDo4au44EGbp6lPZtcrCuScf7M5AiEAu7J9wuHvlkw6TJP1ZQrdsBkdEGFz+lYHjdXQ+fohI8c="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "xrt",
+            "email": "2801882901@qq.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "xrt",
+        "email": "2801882901@qq.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/12.30xrt_1.0.0_1577666508091_0.13322081719347878"
+    },
+    "_hasShrinkwrap": false
+}

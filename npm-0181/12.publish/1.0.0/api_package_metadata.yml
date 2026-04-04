@@ -1,0 +1,49 @@
+{
+    "name": "12.publish",
+    "version": "1.0.0",
+    "description": "large num",
+    "main": "index.js",
+    "scripts": {
+        "prepublish": "webpack"
+    },
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "terser-webpack-plugin": "^5.3.9",
+        "webpack": "^5.88.1",
+        "webpack-cli": "^5.1.4",
+        "webpack-dev-server": "^4.15.1"
+    },
+    "_id": "12.publish@1.0.0",
+    "_nodeVersion": "16.20.0",
+    "_npmVersion": "8.19.4",
+    "dist": {
+        "integrity": "sha512-Xs5mi6L3hHUA63rFLOS9VzuRs0QHy9okPYnwp46qnJRGwLnsjn008/UYmf1Ds8V9dBMgNxxNVaoT6ZLdkDiDXw==",
+        "shasum": "2aa624cf133fa5f6643328c1abb44abb93e959be",
+        "tarball": "https://registry.npmjs.org/12.publish/-/12.publish-1.0.0.tgz",
+        "fileCount": 9,
+        "unpackedSize": 5723,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIDmEdJyySENs+rH3ql/Nq6uvChRVtbvWtl6FUE+GZ/hKAiAG/9oZccdgE6V4G01cuLn8oAqt/ShNy7yJ+3joP6o3Uw=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "jiaqi8796",
+        "email": "jiaqi8796@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "jiaqi8796",
+            "email": "jiaqi8796@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/12.publish_1.0.0_1692888360934_0.9147546222936089"
+    },
+    "_hasShrinkwrap": false
+}

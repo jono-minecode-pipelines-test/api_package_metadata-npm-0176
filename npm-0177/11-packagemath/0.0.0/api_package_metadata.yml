@@ -1,0 +1,50 @@
+{
+    "name": "11-packagemath",
+    "version": "0.0.0",
+    "description": "package math",
+    "main": "main.js",
+    "bin": {
+        "11-packagemath": "main.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git"
+    },
+    "dependencies": {
+        "querystring": ">=0.1.0 <0.2.0",
+        "punycode": ">=1.0.0 <1.1.0"
+    },
+    "author": {
+        "name": "shahla ala"
+    },
+    "license": "BSD-2-Clause",
+    "readme": "this is a readme file",
+    "readmeFilename": "readme.md",
+    "_id": "11-packagemath@0.0.0",
+    "dist": {
+        "shasum": "bebb884a27cb4ba1e6e34b44a14bb78f592f86fb",
+        "tarball": "https://registry.npmjs.org/11-packagemath/-/11-packagemath-0.0.0.tgz",
+        "integrity": "sha512-YPNTA8jAgoM6x2z4f+mO0/lXxS9N3bN+/F1sQM9SYh5v62ilcUQAS2377fRIoOv6JVNCBvZ9GaeEyRuQeyN0OQ==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCICebxAxp7jBmvmKFj3WuoGDMWeAmFooJkUzELYsNH5rxAiEAl3d2c/8VIJul2m9B4Yi9tcuQFsGfY7q6WLQE/1IsFdI="
+            }
+        ]
+    },
+    "_from": ".",
+    "_npmVersion": "1.3.8",
+    "_npmUser": {
+        "name": "shahla",
+        "email": "shahla3000@yahoo.com"
+    },
+    "maintainers": [
+        {
+            "name": "shahla",
+            "email": "shahla3000@yahoo.com"
+        }
+    ]
+}

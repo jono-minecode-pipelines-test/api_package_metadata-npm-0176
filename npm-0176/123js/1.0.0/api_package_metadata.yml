@@ -1,0 +1,44 @@
+{
+    "name": "123js",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.min.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "123js@1.0.0",
+    "_nodeVersion": "10.19.0",
+    "_npmVersion": "6.14.4",
+    "dist": {
+        "integrity": "sha512-NlkB1Y2mGPlHnrEvp7C/s9+PYiPd55bzf2jf4h+f5Qp5BWTpoGd0LOyhMm0IUY0NjUlv/8MSeI29YevaAJRjgA==",
+        "shasum": "ccb841d063ac3b60c99884b00a3642d159c5a4f1",
+        "tarball": "https://registry.npmjs.org/123js/-/123js-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 25022,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJhueRtCRA9TVsSAnZWagAASkIP/3oiYS1gW/x73YIBcIdl\nIzWBhhjdjy17uYaZH30MyB89Fg2BiYFziohhmepVc1dFDVY/57xoiO6Tl2E8\nfYejGM/LIXfVEnIk1O+nj6d0sW/wsvwBL86Qbz1tG9B09takgY+VuiHpVEtx\nvH4IfeC9oT7e+HrYqp44b9cGSfoihII7nzpzfIGvqX/KWOWtIytmZp/l+dvC\n717STBWWPIA1a1xWjRSUikpj4J3pVzQj9ubhOU7hNE++G49yFpUJ19t1RdOa\nuOqMyAUf+2YoijeoSl2FJiv43LA8l+Bwuih1rJQUPNOa+Ph5Tv8EK2qrc9kU\nJfCQs7tF57C7rxlCG9OzYLt1d4bfaTlOpWKG95j4mXWmUApUIanUsFjtSzyI\nvTpwd8H9MDLGpWThJ90xOhiv2tIwHwyjSwW+GhKUN1b4yrErOORBQvwhd414\nZPsjRdYsbZlJIz5SwtshmIZmTh4z6Ry1jskgVSlarP2VjQ3BxCxmJE9Cw4kr\nZ6oecoQcbPRKnJrWUpdzE+T9ITgjzNuI/suYrgxnFvNmq5RAN+Ko0ZQs2mgk\nEbRHayiW+5icpSjEg7kEmYryJTpFLYv7J6S9yYdx9p8SKe5ZJQIqa+zoROvw\ndPohL7UVE6Uk1hCBOAEAKVHNj1X8I1E/EfztabtgpHkVm7de67olxFt25xYv\nZEyb\r\n=rf8d\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQD4eaHHYD275SwpjOOiKz5Nkd1BlNOB9bv+2amZwxdwuwIgTi2tT2YvS8ScB+eUk8eNvS5TL72DlrIXeXcuhmoXJBA="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "js4fun",
+        "email": "letufun@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "js4fun",
+            "email": "letufun@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/123js_1.0.0_1633984424934_0.6601201220983226"
+    },
+    "_hasShrinkwrap": false
+}

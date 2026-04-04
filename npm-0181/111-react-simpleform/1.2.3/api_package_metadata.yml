@@ -1,0 +1,99 @@
+{
+    "name": "111-react-simpleform",
+    "version": "1.2.3",
+    "description": "Small form for React",
+    "main": "dist/react-simpleform.min.js",
+    "scripts": {
+        "build": "webpack -p --mode=build",
+        "dev": "webpack --progress --colors --watch --mode=dev",
+        "example": "webpack-dev-server --content-base example/build/ --config webpack-example.config.js",
+        "test": "echo 'ERROR : no tests yet'"
+    },
+    "devDependencies": {
+        "babel": "6.3.13",
+        "babel-core": "6.1.18",
+        "babel-eslint": "5.0.0",
+        "babel-loader": "6.1.0",
+        "babel-plugin-add-module-exports": "0.1.2",
+        "babel-preset-es2015": "6.3.13",
+        "babel-preset-react": "6.5.0",
+        "babel-preset-stage-0": "6.5.0",
+        "css-loader": "0.23.1",
+        "eslint": "1.7.2",
+        "eslint-loader": "1.1.0",
+        "eslint-plugin-react": "4.2.3",
+        "less": "2.6.1",
+        "less-loader": "2.2.2",
+        "react": "15.0.2",
+        "react-dom": "15.0.2",
+        "react-hot-loader": "1.3.0",
+        "style-loader": "0.13.0",
+        "webpack": "1.12.9"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/111StudioKK/react-simpleform.git"
+    },
+    "keywords": [
+        "react",
+        "es6",
+        "form",
+        "library"
+    ],
+    "author": {
+        "name": "Hugues Alexandre"
+    },
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/111StudioKK/react-simpleform/issues"
+    },
+    "homepage": "https://github.com/111StudioKK/react-simpleform",
+    "peerDependencies": {
+        "react": "^0.14.6",
+        "react-dom": "^0.14.6"
+    },
+    "dependencies": {
+        "moment": "2.12.0",
+        "react-click-outside": "2.1.0",
+        "react-day-picker": "1.3.1",
+        "react-json-tree": "0.6.0",
+        "react-select": "1.0.0-beta13",
+        "react-tagsinput": "3.4.1",
+        "yup": "git+https://github.com/111StudioKK/yup.git"
+    },
+    "gitHead": "5f041e5b2f44b6bf9ec401a9199badff9ce662c6",
+    "_id": "111-react-simpleform@1.2.3",
+    "_shasum": "5f1752765514fe8a78af581994c41985c6b53293",
+    "_from": ".",
+    "_npmVersion": "3.9.5",
+    "_nodeVersion": "6.2.2",
+    "_npmUser": {
+        "name": "bolbovic",
+        "email": "hugues.alex@gmail.com"
+    },
+    "dist": {
+        "shasum": "5f1752765514fe8a78af581994c41985c6b53293",
+        "tarball": "https://registry.npmjs.org/111-react-simpleform/-/111-react-simpleform-1.2.3.tgz",
+        "integrity": "sha512-y4i70TOlpvZAlC/eFTneuHLYddN4QqI0RJObviOQyaM1kPgvXa8dZNNdv9Ryj9+OTsZfc7PmBttZqWDAFw8Unw==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCKGfK5WzvgYmQtRfouO9XiPZw9bQkq/W9ZkXa+p0s4ywIhALYNHL+8Vlxa8VrxiVKcs1TuUHVqmzbSiTcNZy6m3AoX"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "bolbovic",
+            "email": "hugues.alex@gmail.com"
+        },
+        {
+            "name": "fdidron",
+            "email": "florian@111studio.jp"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "packages-16-east.internal.npmjs.com",
+        "tmp": "tmp/111-react-simpleform-1.2.3.tgz_1467277690051_0.9335260584484786"
+    }
+}

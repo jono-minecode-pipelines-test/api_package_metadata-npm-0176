@@ -1,0 +1,54 @@
+{
+    "name": "1234-simple-atm",
+    "version": "1.0.2",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "1234-simple-atm": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7",
+        "@types/node": "^20.12.5"
+    },
+    "dependencies": {
+        "inquirer": "^9.2.17"
+    },
+    "_id": "1234-simple-atm@1.0.2",
+    "_nodeVersion": "20.12.0",
+    "_npmVersion": "10.5.0",
+    "dist": {
+        "integrity": "sha512-tXpSetN/cdkQ/chk57TVuMMIFgual9J3fkHm11PYWvw50S83ur8RtB9Fszu6YDXFVV3bZGccEqOnW8WP9f22hw==",
+        "shasum": "0ea180810e48b1c8a8c8819ecbfc83d446c47414",
+        "tarball": "https://registry.npmjs.org/1234-simple-atm/-/1234-simple-atm-1.0.2.tgz",
+        "fileCount": 5,
+        "unpackedSize": 16778,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCFy4YJ7JL+ZIxMQsVQ2huLyKcjiCzVTuSgqBWNzPNAGwIhAOrDr7KI7fTHx1NbRaxsvQI1c346lzeFlfRCdzGbhB4T"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "fahadmehmoodtariq",
+        "email": "mystudy214809@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "fahadmehmoodtariq",
+            "email": "mystudy214809@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1234-simple-atm_1.0.2_1712439619624_0.22339270240434073"
+    },
+    "_hasShrinkwrap": false
+}

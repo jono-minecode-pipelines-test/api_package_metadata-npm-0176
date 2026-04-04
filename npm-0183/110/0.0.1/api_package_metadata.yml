@@ -1,0 +1,37 @@
+{
+    "name": "110",
+    "version": "0.0.1",
+    "description": "Preprocessor",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "110@0.0.1",
+    "_shasum": "4b8f4209e49d72ccf8988fba23c3e2aacdb4a96c",
+    "_from": ".",
+    "_npmVersion": "2.1.9",
+    "_nodeVersion": "0.10.33",
+    "_npmUser": {
+        "name": "iio",
+        "email": "h-@live.se"
+    },
+    "maintainers": [
+        {
+            "name": "iio",
+            "email": "h-@live.se"
+        }
+    ],
+    "dist": {
+        "shasum": "4b8f4209e49d72ccf8988fba23c3e2aacdb4a96c",
+        "tarball": "https://registry.npmjs.org/110/-/110-0.0.1.tgz",
+        "integrity": "sha512-Of0s7BQ1DCqZP8pTyyLqZjTwFY6t1tczH38lJcKg+PkvjbWWFvo7s7ToSAZR1h1Ka5+jlvp9seIrRTSSIvVbFw==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDBkt3DHFWfGK0sD5NQ9a470FQsmDjD7PRNtW9jbzo7OAIgJ2UguEwGVpr9R+BUbuUEfU6zROT0d3AFyMq3ohcZaRM="
+            }
+        ]
+    }
+}
